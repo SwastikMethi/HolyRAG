@@ -1,0 +1,4 @@
+{
+  "CHAT_MODEL": "glm_4_7_flash",
+  "EMBEDDING_MODEL": "snowflake"
+}

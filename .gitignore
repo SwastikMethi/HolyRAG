@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+data/
+evals/**/.state/
+node_modules/
+/frontend/dist/
+/.playwright-mcp/
+*.log

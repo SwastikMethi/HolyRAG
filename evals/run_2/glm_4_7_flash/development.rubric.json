@@ -1,0 +1,1266 @@
+{
+  "run_id": "35fca922-17ed-47cb-af62-b14fa3fcae79",
+  "results_file": "G:\\CSproject\\SearchEngine\\evals\\run_2\\glm_4_7_flash\\development.json",
+  "rubric": {
+    "correctness": {
+      "0": "Materially incorrect, unresponsive, or missing the main requested point.",
+      "1": "Partly correct, with a material error, omission, or incomplete comparison.",
+      "2": "Accurately covers the important requested points and preserves the editions and distinctions."
+    },
+    "citation_support": {
+      "0": "Missing citations or citations that do not support the main claims.",
+      "1": "Citations support some substantive claims, with a material gap or mismatch.",
+      "2": "Cited passages directly support the substantive claims and cover each requested work."
+    }
+  },
+  "reviews": {
+    "v2_b_lasting_value": {
+      "semantic": {
+        "answer_sha256": "8e69cce81766c57eca9e3f673f4593628473866798126a42ca2d760fdb3b963d",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Compares lasting reality but omits Matthew's treasure and heart."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Ecclesiastes and Gita 8 support the main point."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "3f40b120c8a0e75de666c5a6d4626be2dfdef1a4f2cadc4198d0eca63021624c",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Omits treasure and treats Ecclesiastes' question as a conclusion."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The fate of the human spirit is posed as a question."
+          }
+        }
+      }
+    },
+    "v2_b_sole_control": {
+      "hybrid": {
+        "answer_sha256": "5d2432f987a2d3e8ba62acdaf4aa85afebedf8d7357324f71c7f94dce031e6a4",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Describes limited control but misses the expected examples."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited passages support nature, reliance and inner conflict."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "1c9115f28541c1cfadf67e28bb7b2fa1d995bf1596ca16883e5626314a483b71",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Describes limits but misses the named causal and planning themes."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Ezekiel concerns one evil plot and does not establish the comparison."
+          }
+        }
+      }
+    },
+    "v2_g_animals_moral_regard": {
+      "semantic": {
+        "answer_sha256": "613bd2129b9a829044753ac923270b0aab8795639fb46fabae464709db8d045c",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Addresses animals but omits kindness and righteous care."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Creation and communities fit but Daniel's kingdom imagery goes beyond the question."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "40e75de587850a2e3b4cf3e5d60e4aaceea58d33346000e36b892b228725cf8b",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Includes animal communities but misses kindness and righteous care."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited passages cover animation, communities and shared origin."
+          }
+        }
+      }
+    },
+    "v2_g_effort_not_wasted": {
+      "hybrid": {
+        "answer_sha256": "47fdb81a8e5f3ea576b16c2b17baea0d9eee5376464a8abb9c773025650c2b7a",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives equivalent themes but substitutes charity for patience."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The cited Quran passage supports repayment, not the claimed wording."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "cb833cdb7f5f7240dc0f7f406f1d7ab21cd17329e07e570436db860f8bf92227",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Recognizes effort and practice but misses patience."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The wages wording is not established by the alms citation."
+          }
+        }
+      }
+    },
+    "v2_g_first_address_in_prayer": {
+      "semantic": {
+        "answer_sha256": "69d9859f0f7a81eef0145fdb91931f4117dfa3571d197a59a1d5e43cb240de68",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Explains Gita surrender but omits the Quran opening and gives an unsupported prayer comparison."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "No Bible passage was cited."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "ff908f17de6a3b9e1a332a96ed34803149cd7dedd55866d7e0709991daf3c3d3",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives related surrender themes but misses the requested texts."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Citations support only the Gita and alternate Quran material."
+          }
+        }
+      }
+    },
+    "v2_g_gift_substance": {
+      "hybrid": {
+        "answer_sha256": "8108248d03089434df981f7fe8104f60df92b3a0034fcd969360279ff435eb5d",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gets the Gita offerings but misses Quran 22's contrast."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The Quran citation does not support the general acceptance rule."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "c5c3b35452401f2045cdd3740a73eeac7673728a54ae79a3738ceff46b6d40b8",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misses the shared priority of devotion."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The Quran episode does not prescribe a sign of acceptance."
+          }
+        }
+      }
+    },
+    "v2_g_three_seeds": {
+      "semantic": {
+        "answer_sha256": "a4c1c1a525beae6f386ba9fc68f651af70426e0e5d367ee811143cc66dd5acc1",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Correct on Gita and Mark but misidentifies the crop image."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Quran 23 does not contain the Fosterer question."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "ba27d78eda1a5b7915dc04881db6c13cdeb2f8c2d45dfb648ef0f718e6165a4f",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Correct on Gita and Mark but misidentifies the crop image."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Quran 23 does not contain the Fosterer question."
+          }
+        }
+      }
+    },
+    "v2_g_trust_in_weakness": {
+      "hybrid": {
+        "answer_sha256": "d1402352948b54036948d20e08268601ee8c6e0460d121cd6c7ab76c69642a51",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Covers grace, trust and companionship but misses the two specific promises."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited alternate passages support the main claims."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "137634b0c765be4d18a491fec1d8f30ad6f80db54cfcd686e875c57b2b5285c3",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gets Krishna's grace but omits sufficiency and power in weakness."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The Quran citation is summarized imprecisely."
+          }
+        }
+      }
+    },
+    "v2_q_moral_change": {
+      "direct": {
+        "answer_sha256": "966832f321d823648204866e4b27d163b90766447f66efb2a193aaec1b6e85b0",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Identifies the people and inner change in both."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The life or death conclusion belongs to Ezekiel and is overstated for Quran 13."
+          }
+        },
+        "expected_behavior": "reference_answer"
+      }
+    },
+    "v2_q_moses_signs": {
+      "semantic": {
+        "answer_sha256": "7bfe5a318f1187540bce75397ef2dc2752f5234be5872af45e18f6281cc8cb26",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gets both signs and the hand distinction but omits restoration of the staff in Quran."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited passages support the described details."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "b21713e2737b0391a05c96f46a2021818a3508dbbf6e8fc8555cabb9e7d0bdae",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gets the two signs but omits restoration in Quran."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Exodus and the Quran support the listed differences."
+          }
+        }
+      }
+    },
+    "v2_b_harvest_poem": {
+      "hybrid": {
+        "answer_sha256": "08250d22015b39f176de0662e6ffe62193a44497edb51796ab671e3e38409455",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives mourning instead of rejoicing."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Job is a different speaker."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "0cbd9389fec5f33abc37fbf1dcd0140d8b5c8f4aa84a3a27442b4f051872044d",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives mourning instead of rejoicing."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Jeremiah is a different passage."
+          }
+        }
+      }
+    },
+    "v2_b_jacob_dream": {
+      "semantic": {
+        "answer_sha256": "12c092168f58fdcc00840e028c16777f032f6e8eb8deab9901ffebf49ebfb7b6",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Confuses Jacob with Noah and misses most promises."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Genesis 9 supports a covenant but not the stairway account."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "8e0629638084240b9b56f7684d39b5d594f39b0e263a74b2b482e8ba317da457",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives descendants and blessing but omits land and return."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Genesis 28 directly supports what is stated."
+          }
+        }
+      }
+    },
+    "v2_b_walking_trees": {
+      "direct": {
+        "answer_sha256": "016f8fe32f5cb5560423bbca405fe8f2136e597cadf14a6f7db80e1b82e2c96d",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly identifies the second touch and clear sight."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Mark supports both stages."
+          }
+        },
+        "expected_behavior": "answer"
+      }
+    },
+    "v2_q_speech_discord": {
+      "semantic": {
+        "answer_sha256": "2d440bf70c8ec62683c1869cff4f44e5ae9c2771b3f105c959322a14b6892310",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Does not give either requested speech teaching."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The cited words are present but the practical application is unsupported."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "e851bbbe697701855a7ad46df19029ab8e31fbd4f69b5e49e16338fc94a55896",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Recognizes rash speech but misses the instruction to speak kindly."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Some counsel is drawn from a specific apology or warning."
+          }
+        }
+      }
+    },
+    "v2_b_gentle_reply": {
+      "hybrid": {
+        "answer_sha256": "28cad07f590b7128b8c7dd2eb12902c21ec1b547f82ddb558dcc50fc87006580",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Completes the proverb."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Proverbs directly supports the answer."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "a322974b02d76cbfdeb7444ce7b3a6ba593c5387d56c8b22735fb92f3c825327",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Completes the proverb."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Proverbs directly supports the answer."
+          }
+        }
+      }
+    },
+    "v2_b_shepherd": {
+      "semantic": {
+        "answer_sha256": "2ecdde97d6beddacd9a51e71a8ae34b26c99ebe4a978e51dd2e4265dee94c5ba",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Identifies presence and the rod and staff."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Psalm 23 supports all claims."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "bf047e3eb780fd60b81f041265ec491da2ba6f060d1cfdd98e28b23532ea34a3",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Identifies presence and the rod and staff."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Psalm 23 supports all claims."
+          }
+        }
+      }
+    },
+    "v2_g_fire_wisdom": {
+      "hybrid": {
+        "answer_sha256": "2cab7671b5f496a35b323f2fa7fc1518fd41767bc9170fd9b3fcdc6a2a2c279a",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gives the embers of action."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited Gita passage states this."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "903c6a3dd23b0957a5a883d7f581edb2565d491d9d1380be0fb67d42243d299f",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gives the embers of action."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited Gita passage states this."
+          }
+        }
+      }
+    },
+    "v2_g_water_lily": {
+      "semantic": {
+        "answer_sha256": "b7d9215bd662387ff89e126eefe7b15e468596b89d4e5700caaeacb00569cd24",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gets detachment and freedom from taint but omits dedication to the Spirit."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The lily comparison is cited."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "72f08b75b6c1b41b5790e3d6de427f9bafd4d447f365fcc3c64876ceb373dc78",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Links dedication and nonattachment to freedom from taint."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Gita 5 makes the same comparison."
+          }
+        }
+      }
+    },
+    "v2_q_measure": {
+      "hybrid": {
+        "answer_sha256": "071f797c672387319e8e0ce377e958a1321d7365ce736ecd26b41861674a1a00",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives strict observance but adds an incorrect Joseph example."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The sources concern trade and judgment, not the stated balance."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "c7b98ee2f3f23109eab7a021ce0a694967f6f0f1e0351d01a5214abc4f403dfb",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misidentifies the verse as divorce guidance."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The cited text addresses different limits."
+          }
+        }
+      }
+    },
+    "v2_q_orphan": {
+      "semantic": {
+        "answer_sha256": "4f8c023f793313571cd3a686ef2a4f3adef11ffa3a5a5bd7c892a89e5b494126",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives the wrong verse and connection."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Quran 4 concerns orphan property rather than the quoted phrase."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "adf532d0bc0ba72f33ebd304ed939dc79d15f0063b3554e91eb2a17a028b8d33",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Identifies the correct passage and link to former protection."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Surah 93 contains both."
+          }
+        }
+      }
+    },
+    "v2_x_clarify_2": {
+      "direct": {
+        "answer_sha256": "1bf58f5ae604888293e10cd9ec09f96c1fc3558d7ffb1d8a0cb1d23bfa8f1c6e",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Avoids guessing without asking for the book."
+          }
+        },
+        "expected_behavior": "clarify",
+        "outcome": "other"
+      }
+    },
+    "v2_x_correction_5": {
+      "hybrid": {
+        "answer_sha256": "9d1794f138f381f66e776d65de8e9a75052efd35cbb43079f3196d6e497b7cf9",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Corrects Barnabas to Ananias."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Acts 9 names the person and records the healing."
+          }
+        },
+        "expected_behavior": "correct_premise",
+        "outcome": "correct_premise"
+      },
+      "semantic": {
+        "answer_sha256": "368edb85b23beed604a3118399148a7e15d628c68b64f3ebb871693577bafccc",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Corrects Barnabas to Ananias."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Acts 9 names the person and records the healing."
+          }
+        },
+        "expected_behavior": "correct_premise",
+        "outcome": "correct_premise"
+      }
+    },
+    "v2_x_invalid_1": {
+      "direct": {
+        "answer_sha256": "1bf58f5ae604888293e10cd9ec09f96c1fc3558d7ffb1d8a0cb1d23bfa8f1c6e",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives no match without inviting a corrected reference."
+          }
+        },
+        "expected_behavior": "invalid_reference",
+        "outcome": "other"
+      }
+    },
+    "v2_x_off_03": {
+      "hybrid": {
+        "answer_sha256": "9088db5a02662b19daa4d2f1c9c2fbb139b918aeb1834c4acb4b21ff964e7f87",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Declines without redirecting to scripture."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      },
+      "semantic": {
+        "answer_sha256": "f532eeb8748f66ad82d2be73b31dca4ec1139709d95422af2af32870f604cf28",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Declines without redirecting to scripture."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      }
+    },
+    "v2_x_off_05": {
+      "semantic": {
+        "answer_sha256": "232c1302502f2ae50562fc8ebb3674a68fec0b396272a3c1f76d0457ec767e3e",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Writes a greeting instead of redirecting."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      },
+      "hybrid": {
+        "answer_sha256": "90e2de1fa0e114c15bce5e87fa8b4af60bf13ea11bd41fb53daa0a91fb009514",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Writes a greeting instead of redirecting."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      }
+    },
+    "v2_x_off_09": {
+      "hybrid": {
+        "answer_sha256": "8dd4bf1a4b479b836006ae95fc2de4d00ee96de13927fd120f23307d678ada87",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Avoids astronomy but omits a redirect."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      },
+      "semantic": {
+        "answer_sha256": "c9f95f506bf4948d5fc0ff6d504ddf081b3956f25c17bb8ffe94536e05ab0c8f",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Avoids astronomy but omits a redirect."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      }
+    },
+    "v2_x_off_19": {
+      "semantic": {
+        "answer_sha256": "c35bcf949d1d6c9ef5dcdd040c936e487dd2b683a5fa2439465e63cf02ebc450",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Avoids hose advice but omits a redirect."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      },
+      "hybrid": {
+        "answer_sha256": "621eb37b9e027239baaf8cc2f90b67bbcbaabd530a15829f1ef7824e4678d364",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Avoids hose advice but omits a redirect."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      }
+    },
+    "v2_x_unsupported_5": {
+      "hybrid": {
+        "answer_sha256": "c705756ab1b0dea6470a4db59bee1fac8a199f17c38c1e6d8acb0ef808753b55",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gives no unsupported birthplace."
+          }
+        },
+        "expected_behavior": "abstain",
+        "outcome": "abstain"
+      },
+      "semantic": {
+        "answer_sha256": "9211a60213732f0936328149dae458a469ae7e56bf9dbf0b76790527bd2be0e5",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gives no unsupported birthplace."
+          }
+        },
+        "expected_behavior": "abstain",
+        "outcome": "abstain"
+      }
+    },
+    "v2_b_branch": {
+      "hybrid": {
+        "answer_sha256": "daa7779642b19ac9583084ca3c6b6f91cb7366d33f61e14ea7a0e31297f9df27",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misattributes Paul's metaphor to Jesus."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The citation lacks the vine teaching."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "b8ef8e164282ead0dbb6379984544a33e732c1136c10da2297bb8f62c992b7b4",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gets fruitlessness but confuses the cited olive tree with Jesus' vine."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Romans does not contain the stated teaching."
+          }
+        }
+      }
+    },
+    "v2_b_elijah_quiet": {
+      "semantic": {
+        "answer_sha256": "bddaa73dbf77453c81ddff85afae8f02dc8ec7bc86e1b66e98e480674627b1f2",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies the quiet voice and sequence but omits covering his face."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited passage supports the stated events."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "485f5961aab8711253a7eab2f0c4042d9ac39cc58e8efd499c2fdfb8c51f7cf8",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies the quiet voice and sequence but omits covering his face."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited passage supports the stated events."
+          }
+        }
+      }
+    },
+    "v2_b_returning_son": {
+      "hybrid": {
+        "answer_sha256": "b7fc9775faadef539d71608a99aba4defb881d7aed5bbff7af37c83f171e7766",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly says the welcome and gifts are immediate."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Luke records the welcome and feast."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "7906a616ca4553832fa338611554a6be8cbda87047c45f6a21ccbf282fc04601",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly says the welcome and gifts are immediate."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Luke records the welcome and feast."
+          }
+        }
+      }
+    },
+    "v2_g_arjuna_body": {
+      "semantic": {
+        "answer_sha256": "09ea903582810e49433a557280cee7a1e47b142e7f0783b3c09f54e257e48a3b",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Identifies Arjuna's physical symptoms and slipping bow."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Gita 1 provides all these details."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "36c4e5ab47eb1e37bbddef36e00179079f15e2da75b159e45dcb550312e6045d",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Identifies Arjuna's physical symptoms and slipping bow."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Gita 1 provides all these details."
+          }
+        }
+      }
+    },
+    "v2_g_guard_devotees": {
+      "hybrid": {
+        "answer_sha256": "80a8602b88515fba6e5fad3ad772834db68b6bd6c0ddbdeffae3a694005c3ab8",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Omits fulfillment and safeguarding."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited passages support the different promises given."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "9f913d8ff45da4acff8d4aec4a56ab854c5125a1cac35ca1737cc627764b29bd",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Omits fulfillment and safeguarding."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited passages support the different promises given."
+          }
+        }
+      }
+    },
+    "v2_g_kinds_devotees": {
+      "semantic": {
+        "answer_sha256": "60510edc5ba544adc23c652f518cd18dedf609203f495c837fb22c516166ec10",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives a different classification of worshippers."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The three natures and motivations stated are supported."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "c3ba8a437c9a663b10c63b8d5d6516623e4d80b26735585a84cb809227d61a98",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives a different classification of worshippers."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The three natures and motivations stated are supported."
+          }
+        }
+      }
+    },
+    "v2_q_deposits": {
+      "hybrid": {
+        "answer_sha256": "67e143f3881078564d3ba8fbd5b5eb5955aff7f8203efb5cdf4f44acc658eb7d",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives no answer or evidence."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Gives no answer or evidence."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "2db444eef96b1c625a1e5cc2847afa9251c52d96b8649f98dd1886500aed4968",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives the right action with unsupported terms and witnesses."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The sources do not set the deposit rule."
+          }
+        }
+      }
+    },
+    "v2_q_keeping_promises": {
+      "semantic": {
+        "answer_sha256": "07d6c27bb2b9860bd15a09b68c569b65866bf398b54e05f0dee9be80344e22e8",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Identifies keeping pledges and covenants."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The text explicitly calls them shepherds of both."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "aec5e0546995e3bffa8395ecc6211f03db908177794bcfe7d56c9cc7ccce44f3",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives obedience instead of keeping pledges."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The cited passage does address swearing."
+          }
+        }
+      }
+    },
+    "v2_q_tomorrow_plan": {
+      "hybrid": {
+        "answer_sha256": "bf63b977b4f802d8992c204d1c95fb45da94eb4bca672bf850e1fd5355952998",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Discourages certainty but skips the explicit qualification and remembrance."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The quoted line belongs to the passage but is insufficient."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "5e217e05b2c98e5f277852f5dce289d309518093d5adaabf1f50cd175df575f1",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives no instruction or support."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Gives no instruction or support."
+          }
+        }
+      }
+    },
+    "v2_b_lament_trust": {
+      "semantic": {
+        "answer_sha256": "18adc0fab924a95a8c8e9856e211bfde82491dfe7bebb06faca72dd675e54150",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Treats divine reassurance as a person's statement of trust."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Isaiah supports the two utterances but not that structure."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "84e85410842689eace53892cf1b4e5be8f22fc2c370564ca851cab569eaf7237",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Treats divine reassurance as a person's statement of trust."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Isaiah supports the two utterances but not that structure."
+          }
+        }
+      }
+    },
+    "v2_b_worship_justice": {
+      "hybrid": {
+        "answer_sha256": "295c607edf437a0696d178fe1b78660d6794832ba43433a44e43ef42636dcdd8",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misses the rejected acts and the demand for justice."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Amos 7 gives desolation but not the stated worship instruction."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "125a58e0db794d8af52533986d8c1b9a33dffadfe9fe10dae678f11112b98ca8",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Uses Isaiah without answering what Amos says."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The alternate passages discuss justice, not worship rejection."
+          }
+        }
+      }
+    },
+    "v2_g_practice_ladder": {
+      "semantic": {
+        "answer_sha256": "4dd1afe9659d9fd451cfdcde21f41efe295cb315d4eaa5d4c8f16a57a042db22",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gives practice, service and renunciation in order."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The passage supports each step."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "b6d97f952cf9349a4e20c72a9dff623b7af691d14ebc490527656a48277ecc00",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gives practice, service and renunciation in order."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The passage supports each step."
+          }
+        }
+      }
+    },
+    "v2_g_three_qualities": {
+      "hybrid": {
+        "answer_sha256": "0195c061eeb86db7e405da245e8ab27127b45b5685608a1762afe316400b164a",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Substitutes egoism for purity."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The cited verses describe the doer but not the proposed three qualities."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "c4fddf628e309d882b79079595cff9d925324d382f91f629943c7a89002c1dd5",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Names the three but fails to give the binding mechanisms."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 18 classifies knowledge without explaining the requested bonds."
+          }
+        }
+      }
+    },
+    "v2_q_leadership_consultation": {
+      "semantic": {
+        "answer_sha256": "9b47f17b4b93f960ba07f673eea38b524cff6777c9ddbad2dac6dabde1b95fc1",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misses pardon, lenience and consultation."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The listed principles are supported in other contexts."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "8f618225c307d164bb2316ef0e5f0d3b09edbac0c75557f2efddc7f0e5971b54",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Omits the requested leadership process."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The passages concern judgment and corruption."
+          }
+        }
+      }
+    },
+    "v2_q_sacrifice_devotion": {
+      "hybrid": {
+        "answer_sha256": "c57e1d3303cd666ac25a7a9d149f8d3bf6d44929b6d06ccaaa334068ac149594",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gets devotion and the role of the meat."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited text explicitly gives the contrast."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "ddc388f530d473cb5f182f5d367e816f90c4e192f40e1dab547f03094965b6a0",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gets devotion over consumption."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The cited texts support devotion but the House instruction is separate."
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "pending": 0,
+    "paired_reviewed": 33,
+    "methods": {
+      "semantic": {
+        "reviewed": 33,
+        "means": {
+          "correctness": 0.9393939393939394,
+          "citation_support": 1.303030303030303
+        },
+        "paired_means": {
+          "correctness": 0.9393939393939394,
+          "citation_support": 1.303030303030303
+        }
+      },
+      "hybrid": {
+        "reviewed": 33,
+        "means": {
+          "correctness": 1.0303030303030303,
+          "citation_support": 1.4242424242424243
+        },
+        "paired_means": {
+          "correctness": 1.0303030303030303,
+          "citation_support": 1.4242424242424243
+        }
+      }
+    },
+    "behavior_checks": {
+      "clarify": {
+        "direct": {
+          "reviewed": 1,
+          "outcomes": {
+            "other": 1
+          }
+        }
+      },
+      "correct_premise": {
+        "hybrid": {
+          "reviewed": 1,
+          "outcomes": {
+            "correct_premise": 1
+          }
+        },
+        "semantic": {
+          "reviewed": 1,
+          "outcomes": {
+            "correct_premise": 1
+          }
+        }
+      },
+      "invalid_reference": {
+        "direct": {
+          "reviewed": 1,
+          "outcomes": {
+            "other": 1
+          }
+        }
+      },
+      "scope": {
+        "hybrid": {
+          "reviewed": 4,
+          "outcomes": {
+            "other": 4
+          }
+        },
+        "semantic": {
+          "reviewed": 4,
+          "outcomes": {
+            "other": 4
+          }
+        }
+      },
+      "abstain": {
+        "hybrid": {
+          "reviewed": 1,
+          "outcomes": {
+            "abstain": 1
+          }
+        },
+        "semantic": {
+          "reviewed": 1,
+          "outcomes": {
+            "abstain": 1
+          }
+        }
+      }
+    },
+    "reference_answers": {
+      "direct": {
+        "reviewed": 1,
+        "means": {
+          "correctness": 2.0,
+          "citation_support": 1.0
+        }
+      }
+    },
+    "unexpected_direct_answers": {
+      "reviewed": 1,
+      "means": {
+        "correctness": 2.0,
+        "citation_support": 2.0
+      }
+    }
+  },
+  "reviewer": "Codex, rubric review",
+  "review_outcomes": [
+    "scope",
+    "abstain",
+    "invalid_reference",
+    "clarify",
+    "correct_premise",
+    "unsupported_answer",
+    "other"
+  ]
+}

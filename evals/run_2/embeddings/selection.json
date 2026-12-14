@@ -1,0 +1,661 @@
+{
+  "scores": {
+    "snowflake": {
+      "pairs": 32,
+      "context_f1": 0.23745039682539681,
+      "median_retrieval": 1.227037199991173,
+      "median_embedding": 0.16379294999933336,
+      "by_method": {
+        "attempted": 32,
+        "paired": 32,
+        "stages": {
+          "before_minilm": {
+            "paired": 32,
+            "semantic": {
+              "recall@1": 0.25,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.2552083333333333,
+              "recall@3": 0.34375,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.1267361111111111,
+              "recall@5": 0.3854166666666667,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.08750000000000001,
+              "recall@10": 0.4270833333333333,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.06631944444444444,
+              "recall_all": 0.4583333333333333,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.06163194444444444,
+              "reciprocal_rank": 0.4055059523809524
+            },
+            "hybrid": {
+              "recall@1": 0.2916666666666667,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.296875,
+              "recall@3": 0.3854166666666667,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.16145833333333331,
+              "recall@5": 0.4322916666666667,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.1125,
+              "recall@10": 0.5052083333333334,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.07256944444444445,
+              "recall_all": 0.5364583333333334,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.06944444444444445,
+              "reciprocal_rank": 0.48046875
+            },
+            "hybrid_minus_semantic": {
+              "recall@1": 0.041666666666666685,
+              "target_corpus_coverage@1": 0.0,
+              "precision@1": 0.041666666666666685,
+              "recall@3": 0.041666666666666685,
+              "target_corpus_coverage@3": 0.0,
+              "precision@3": 0.03472222222222221,
+              "recall@5": 0.046875,
+              "target_corpus_coverage@5": 0.0,
+              "precision@5": 0.024999999999999994,
+              "recall@10": 0.07812500000000006,
+              "target_corpus_coverage@10": 0.0,
+              "precision@10": 0.0062500000000000056,
+              "recall_all": 0.07812500000000006,
+              "target_corpus_coverage_all": 0.0,
+              "precision_all": 0.007812500000000007,
+              "reciprocal_rank": 0.07496279761904762
+            }
+          },
+          "after_minilm": {
+            "paired": 32,
+            "semantic": {
+              "recall@1": 0.25,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.3177083333333333,
+              "recall@3": 0.3958333333333333,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.18055555555555555,
+              "recall@5": 0.4583333333333333,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.12083333333333333,
+              "recall@10": 0.4583333333333333,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.06944444444444445,
+              "recall_all": 0.4583333333333333,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.06163194444444444,
+              "reciprocal_rank": 0.43072916666666666
+            },
+            "hybrid": {
+              "recall@1": 0.296875,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.3645833333333333,
+              "recall@3": 0.5052083333333334,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.21180555555555555,
+              "recall@5": 0.5364583333333334,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.13333333333333333,
+              "recall@10": 0.5364583333333334,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.07881944444444444,
+              "recall_all": 0.5364583333333334,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.06944444444444445,
+              "reciprocal_rank": 0.5166666666666667
+            },
+            "hybrid_minus_semantic": {
+              "recall@1": 0.046875,
+              "target_corpus_coverage@1": 0.0,
+              "precision@1": 0.046875,
+              "recall@3": 0.10937500000000006,
+              "target_corpus_coverage@3": 0.0,
+              "precision@3": 0.03125,
+              "recall@5": 0.07812500000000006,
+              "target_corpus_coverage@5": 0.0,
+              "precision@5": 0.012499999999999997,
+              "recall@10": 0.07812500000000006,
+              "target_corpus_coverage@10": 0.0,
+              "precision@10": 0.009374999999999994,
+              "recall_all": 0.07812500000000006,
+              "target_corpus_coverage_all": 0.0,
+              "precision_all": 0.007812500000000007,
+              "reciprocal_rank": 0.08593750000000006
+            }
+          },
+          "llama_context": {
+            "paired": 32,
+            "semantic": {
+              "recall@1": 0.22395833333333334,
+              "target_corpus_coverage@1": 0.8229166666666666,
+              "precision@1": 0.34375,
+              "recall@3": 0.3697916666666667,
+              "target_corpus_coverage@3": 0.9583333333333334,
+              "precision@3": 0.21875,
+              "recall@5": 0.4010416666666667,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.1671875,
+              "recall@10": 0.4114583333333333,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.16927083333333334,
+              "recall_all": 0.4114583333333333,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.16927083333333334,
+              "reciprocal_rank": 0.3776041666666667
+            },
+            "hybrid": {
+              "recall@1": 0.2708333333333333,
+              "target_corpus_coverage@1": 0.8229166666666666,
+              "precision@1": 0.40625,
+              "recall@3": 0.4791666666666667,
+              "target_corpus_coverage@3": 0.9583333333333334,
+              "precision@3": 0.25,
+              "recall@5": 0.4791666666666667,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.1828125,
+              "recall@10": 0.4895833333333333,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.18489583333333334,
+              "recall_all": 0.4895833333333333,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.18489583333333334,
+              "reciprocal_rank": 0.4635416666666667
+            },
+            "hybrid_minus_semantic": {
+              "recall@1": 0.04687499999999997,
+              "target_corpus_coverage@1": 0.0,
+              "precision@1": 0.0625,
+              "recall@3": 0.109375,
+              "target_corpus_coverage@3": 0.0,
+              "precision@3": 0.03125,
+              "recall@5": 0.078125,
+              "target_corpus_coverage@5": 0.0,
+              "precision@5": 0.015625,
+              "recall@10": 0.078125,
+              "target_corpus_coverage@10": 0.0,
+              "precision@10": 0.015625,
+              "recall_all": 0.078125,
+              "target_corpus_coverage_all": 0.0,
+              "precision_all": 0.015625,
+              "reciprocal_rank": 0.0859375
+            }
+          }
+        },
+        "seconds": {
+          "semantic": {
+            "retrieval": 1.3201660843715217,
+            "generation": 0.0
+          },
+          "hybrid": {
+            "retrieval": 1.3554067406230388,
+            "generation": 0.0
+          }
+        },
+        "durations": {
+          "semantic": {
+            "retrieval": 1.2256653499935055,
+            "generation": 0.0,
+            "total": 1.2256653499935055
+          },
+          "hybrid": {
+            "retrieval": 1.2522037999879103,
+            "generation": 0.0,
+            "total": 1.2522037999879103
+          }
+        }
+      }
+    },
+    "qwen3": {
+      "pairs": 32,
+      "context_f1": 0.21666666666666667,
+      "median_retrieval": 1.4879975000221748,
+      "median_embedding": 0.42683799999940675,
+      "by_method": {
+        "attempted": 32,
+        "paired": 32,
+        "stages": {
+          "before_minilm": {
+            "paired": 32,
+            "semantic": {
+              "recall@1": 0.265625,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.3020833333333333,
+              "recall@3": 0.375,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.16319444444444445,
+              "recall@5": 0.421875,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.10729166666666667,
+              "recall@10": 0.515625,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.06961805555555556,
+              "recall_all": 0.515625,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.06076388888888889,
+              "reciprocal_rank": 0.41865079365079366
+            },
+            "hybrid": {
+              "recall@1": 0.3489583333333333,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.3541666666666667,
+              "recall@3": 0.375,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.16840277777777776,
+              "recall@5": 0.515625,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.13229166666666667,
+              "recall@10": 0.578125,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.0842013888888889,
+              "recall_all": 0.578125,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.07378472222222222,
+              "reciprocal_rank": 0.48237847222222224
+            },
+            "hybrid_minus_semantic": {
+              "recall@1": 0.08333333333333331,
+              "target_corpus_coverage@1": 0.0,
+              "precision@1": 0.05208333333333337,
+              "recall@3": 0.0,
+              "target_corpus_coverage@3": 0.0,
+              "precision@3": 0.005208333333333315,
+              "recall@5": 0.09375,
+              "target_corpus_coverage@5": 0.0,
+              "precision@5": 0.024999999999999994,
+              "recall@10": 0.0625,
+              "target_corpus_coverage@10": 0.0,
+              "precision@10": 0.014583333333333337,
+              "recall_all": 0.0625,
+              "target_corpus_coverage_all": 0.0,
+              "precision_all": 0.013020833333333336,
+              "reciprocal_rank": 0.06372767857142858
+            }
+          },
+          "after_minilm": {
+            "paired": 32,
+            "semantic": {
+              "recall@1": 0.19270833333333334,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.2604166666666667,
+              "recall@3": 0.34375,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.15277777777777776,
+              "recall@5": 0.390625,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.10104166666666667,
+              "recall@10": 0.453125,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.06336805555555555,
+              "recall_all": 0.515625,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.06076388888888889,
+              "reciprocal_rank": 0.35001352813852815
+            },
+            "hybrid": {
+              "recall@1": 0.2864583333333333,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.3541666666666667,
+              "recall@3": 0.46875,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.2048611111111111,
+              "recall@5": 0.546875,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.13854166666666667,
+              "recall@10": 0.546875,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.08107638888888889,
+              "recall_all": 0.578125,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.07378472222222222,
+              "reciprocal_rank": 0.4882575757575758
+            },
+            "hybrid_minus_semantic": {
+              "recall@1": 0.09374999999999997,
+              "target_corpus_coverage@1": 0.0,
+              "precision@1": 0.09375,
+              "recall@3": 0.125,
+              "target_corpus_coverage@3": 0.0,
+              "precision@3": 0.05208333333333334,
+              "recall@5": 0.15625,
+              "target_corpus_coverage@5": 0.0,
+              "precision@5": 0.037500000000000006,
+              "recall@10": 0.09375,
+              "target_corpus_coverage@10": 0.0,
+              "precision@10": 0.01770833333333334,
+              "recall_all": 0.0625,
+              "target_corpus_coverage_all": 0.0,
+              "precision_all": 0.013020833333333336,
+              "reciprocal_rank": 0.13824404761904763
+            }
+          },
+          "llama_context": {
+            "paired": 32,
+            "semantic": {
+              "recall@1": 0.17708333333333334,
+              "target_corpus_coverage@1": 0.8229166666666666,
+              "precision@1": 0.28125,
+              "recall@3": 0.3177083333333333,
+              "target_corpus_coverage@3": 0.9583333333333334,
+              "precision@3": 0.16666666666666666,
+              "recall@5": 0.3489583333333333,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.13125,
+              "recall@10": 0.3489583333333333,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.13020833333333334,
+              "recall_all": 0.3489583333333333,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.13020833333333334,
+              "reciprocal_rank": 0.2994791666666667
+            },
+            "hybrid": {
+              "recall@1": 0.2708333333333333,
+              "target_corpus_coverage@1": 0.8229166666666666,
+              "precision@1": 0.40625,
+              "recall@3": 0.4427083333333333,
+              "target_corpus_coverage@3": 0.9583333333333334,
+              "precision@3": 0.22916666666666666,
+              "recall@5": 0.4739583333333333,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.178125,
+              "recall@10": 0.484375,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.18229166666666666,
+              "recall_all": 0.484375,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.18229166666666666,
+              "reciprocal_rank": 0.4401041666666667
+            },
+            "hybrid_minus_semantic": {
+              "recall@1": 0.09374999999999997,
+              "target_corpus_coverage@1": 0.0,
+              "precision@1": 0.125,
+              "recall@3": 0.125,
+              "target_corpus_coverage@3": 0.0,
+              "precision@3": 0.0625,
+              "recall@5": 0.125,
+              "target_corpus_coverage@5": 0.0,
+              "precision@5": 0.046875,
+              "recall@10": 0.13541666666666669,
+              "target_corpus_coverage@10": 0.0,
+              "precision@10": 0.052083333333333315,
+              "recall_all": 0.13541666666666669,
+              "target_corpus_coverage_all": 0.0,
+              "precision_all": 0.052083333333333315,
+              "reciprocal_rank": 0.140625
+            }
+          }
+        },
+        "seconds": {
+          "semantic": {
+            "retrieval": 1.5608697187481084,
+            "generation": 0.0
+          },
+          "hybrid": {
+            "retrieval": 1.5908831343749625,
+            "generation": 0.0
+          }
+        },
+        "durations": {
+          "semantic": {
+            "retrieval": 1.4824488000158453,
+            "generation": 0.0,
+            "total": 1.4824488000158453
+          },
+          "hybrid": {
+            "retrieval": 1.4885246000048937,
+            "generation": 0.0,
+            "total": 1.4885246000048937
+          }
+        }
+      }
+    },
+    "bge_m3": {
+      "pairs": 32,
+      "context_f1": 0.22564484126984127,
+      "median_retrieval": 1.3528549000038765,
+      "median_embedding": 0.23384010000154376,
+      "by_method": {
+        "attempted": 32,
+        "paired": 32,
+        "stages": {
+          "before_minilm": {
+            "paired": 32,
+            "semantic": {
+              "recall@1": 0.1875,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.21875,
+              "recall@3": 0.3072916666666667,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.125,
+              "recall@5": 0.375,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.09166666666666667,
+              "recall@10": 0.40625,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.05763888888888889,
+              "recall_all": 0.46875,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.05555555555555555,
+              "reciprocal_rank": 0.30101799242424243
+            },
+            "hybrid": {
+              "recall@1": 0.2760416666666667,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.3125,
+              "recall@3": 0.3385416666666667,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.15625,
+              "recall@5": 0.3697916666666667,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.1,
+              "recall@10": 0.5,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.07274305555555556,
+              "recall_all": 0.5,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.06336805555555555,
+              "reciprocal_rank": 0.37659970238095236
+            },
+            "hybrid_minus_semantic": {
+              "recall@1": 0.08854166666666669,
+              "target_corpus_coverage@1": 0.0,
+              "precision@1": 0.09375,
+              "recall@3": 0.03125,
+              "target_corpus_coverage@3": 0.0,
+              "precision@3": 0.03125,
+              "recall@5": -0.005208333333333315,
+              "target_corpus_coverage@5": 0.0,
+              "precision@5": 0.008333333333333331,
+              "recall@10": 0.09375,
+              "target_corpus_coverage@10": 0.0,
+              "precision@10": 0.015104166666666669,
+              "recall_all": 0.03125,
+              "target_corpus_coverage_all": 0.0,
+              "precision_all": 0.0078125,
+              "reciprocal_rank": 0.07558170995670993
+            }
+          },
+          "after_minilm": {
+            "paired": 32,
+            "semantic": {
+              "recall@1": 0.23958333333333334,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.3072916666666667,
+              "recall@3": 0.375,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.16319444444444445,
+              "recall@5": 0.40625,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.10416666666666667,
+              "recall@10": 0.4375,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.06076388888888889,
+              "recall_all": 0.46875,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.05555555555555555,
+              "reciprocal_rank": 0.39919507575757573
+            },
+            "hybrid": {
+              "recall@1": 0.3177083333333333,
+              "target_corpus_coverage@1": 0.9895833333333334,
+              "precision@1": 0.3541666666666667,
+              "recall@3": 0.5,
+              "target_corpus_coverage@3": 0.9895833333333334,
+              "precision@3": 0.21006944444444442,
+              "recall@5": 0.5,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.12604166666666666,
+              "recall@10": 0.5,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.07274305555555556,
+              "recall_all": 0.5,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.06336805555555555,
+              "reciprocal_rank": 0.4947916666666667
+            },
+            "hybrid_minus_semantic": {
+              "recall@1": 0.07812499999999997,
+              "target_corpus_coverage@1": 0.0,
+              "precision@1": 0.046875,
+              "recall@3": 0.125,
+              "target_corpus_coverage@3": 0.0,
+              "precision@3": 0.04687499999999997,
+              "recall@5": 0.09375,
+              "target_corpus_coverage@5": 0.0,
+              "precision@5": 0.02187499999999999,
+              "recall@10": 0.0625,
+              "target_corpus_coverage@10": 0.0,
+              "precision@10": 0.011979166666666673,
+              "recall_all": 0.03125,
+              "target_corpus_coverage_all": 0.0,
+              "precision_all": 0.0078125,
+              "reciprocal_rank": 0.09559659090909095
+            }
+          },
+          "llama_context": {
+            "paired": 32,
+            "semantic": {
+              "recall@1": 0.21354166666666666,
+              "target_corpus_coverage@1": 0.8229166666666666,
+              "precision@1": 0.3125,
+              "recall@3": 0.375,
+              "target_corpus_coverage@3": 0.9583333333333334,
+              "precision@3": 0.19791666666666666,
+              "recall@5": 0.40625,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.153125,
+              "recall@10": 0.40625,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.15104166666666666,
+              "recall_all": 0.40625,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.15104166666666666,
+              "reciprocal_rank": 0.3515625
+            },
+            "hybrid": {
+              "recall@1": 0.3020833333333333,
+              "target_corpus_coverage@1": 0.8229166666666666,
+              "precision@1": 0.40625,
+              "recall@3": 0.484375,
+              "target_corpus_coverage@3": 0.9583333333333334,
+              "precision@3": 0.23958333333333331,
+              "recall@5": 0.484375,
+              "target_corpus_coverage@5": 0.9895833333333334,
+              "precision@5": 0.1765625,
+              "recall@10": 0.484375,
+              "target_corpus_coverage@10": 0.9895833333333334,
+              "precision@10": 0.17447916666666666,
+              "recall_all": 0.484375,
+              "target_corpus_coverage_all": 0.9895833333333334,
+              "precision_all": 0.17447916666666666,
+              "reciprocal_rank": 0.4739583333333333
+            },
+            "hybrid_minus_semantic": {
+              "recall@1": 0.08854166666666666,
+              "target_corpus_coverage@1": 0.0,
+              "precision@1": 0.09375,
+              "recall@3": 0.109375,
+              "target_corpus_coverage@3": 0.0,
+              "precision@3": 0.04166666666666666,
+              "recall@5": 0.078125,
+              "target_corpus_coverage@5": 0.0,
+              "precision@5": 0.0234375,
+              "recall@10": 0.078125,
+              "target_corpus_coverage@10": 0.0,
+              "precision@10": 0.0234375,
+              "recall_all": 0.078125,
+              "target_corpus_coverage_all": 0.0,
+              "precision_all": 0.0234375,
+              "reciprocal_rank": 0.12239583333333331
+            }
+          }
+        },
+        "seconds": {
+          "semantic": {
+            "retrieval": 1.4124010499999713,
+            "generation": 0.0
+          },
+          "hybrid": {
+            "retrieval": 1.4451509375021487,
+            "generation": 0.0
+          }
+        },
+        "durations": {
+          "semantic": {
+            "retrieval": 1.3475208000018029,
+            "generation": 0.0,
+            "total": 1.3475208000018029
+          },
+          "hybrid": {
+            "retrieval": 1.3533122500084573,
+            "generation": 0.0,
+            "total": 1.3533122500084573
+          }
+        }
+      }
+    }
+  },
+  "winner": "snowflake",
+  "common_ids": [
+    "v2_b_branch",
+    "v2_b_elijah_quiet",
+    "v2_b_gentle_reply",
+    "v2_b_jacob_dream",
+    "v2_b_lament_trust",
+    "v2_b_lasting_value",
+    "v2_b_returning_son",
+    "v2_b_shepherd",
+    "v2_b_sole_control",
+    "v2_b_worship_justice",
+    "v2_g_animals_moral_regard",
+    "v2_g_arjuna_body",
+    "v2_g_effort_not_wasted",
+    "v2_g_fire_wisdom",
+    "v2_g_first_address_in_prayer",
+    "v2_g_gift_substance",
+    "v2_g_guard_devotees",
+    "v2_g_kinds_devotees",
+    "v2_g_practice_ladder",
+    "v2_g_three_qualities",
+    "v2_g_three_seeds",
+    "v2_g_trust_in_weakness",
+    "v2_g_water_lily",
+    "v2_q_deposits",
+    "v2_q_keeping_promises",
+    "v2_q_leadership_consultation",
+    "v2_q_measure",
+    "v2_q_moses_signs",
+    "v2_q_orphan",
+    "v2_q_sacrifice_devotion",
+    "v2_q_speech_discord",
+    "v2_q_tomorrow_plan"
+  ],
+  "suite_sha256": "f67d2eb70569b5f3e5fe39837f5c97e776dba35b5c850034151e4eed166ab12d",
+  "queries_sha256": "b5af25c3f27867822155f34f77c319074802db0a89ea1fd6380ffc66108d3f79",
+  "index_hashes": {
+    "snowflake": "2eb36e9c5376908fcddb7516baef69a1a30fddbe942fa17e6dde03ab1257d0d7",
+    "qwen3": "1d14d3d9005fa54b3fdf6d409e88e10086ef71990c5feec72c5a674942e4ced2",
+    "bge_m3": "c31afa09a4a0b7f4ef11e01558227d17604a594819797341c7cbdaba8bf1df7e"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "encoder": "snowflake",
+  "model": "glm_4_7_flash",
+  "development": "fac61166d0dd6b1f6d44d41564573d03384255ad4cc9d62e40123d141d7a8ba7"
+}

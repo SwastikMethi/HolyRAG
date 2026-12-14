@@ -1,0 +1,506 @@
+{
+  "common_ids": [
+    "v2_b_anger_process",
+    "v2_b_ant_prepares",
+    "v2_b_birds_shift",
+    "v2_b_body_soul",
+    "v2_b_devotion_words",
+    "v2_b_different_gifts",
+    "v2_b_dim_mirror",
+    "v2_b_eagles",
+    "v2_b_everyday_teaching",
+    "v2_b_exiles_city",
+    "v2_b_famine_storage",
+    "v2_b_gate_images",
+    "v2_b_harvest_margin",
+    "v2_b_human_form",
+    "v2_b_i_am",
+    "v2_b_image",
+    "v2_b_jacob_name",
+    "v2_b_job_setbacks",
+    "v2_b_jonah_prayer",
+    "v2_b_judge_city",
+    "v2_b_lamp_images",
+    "v2_b_listen_anger",
+    "v2_b_manna_overnight",
+    "v2_b_moderate_fast",
+    "v2_b_no_hiding",
+    "v2_b_ordinary_work",
+    "v2_b_outward_looks",
+    "v2_b_praise_shift",
+    "v2_b_prayer_anxiety",
+    "v2_b_prayer_humility",
+    "v2_b_rain_word",
+    "v2_b_ruth_loyalty",
+    "v2_b_salt",
+    "v2_b_season",
+    "v2_b_seek_advice",
+    "v2_b_self_exam",
+    "v2_b_sky_wordless",
+    "v2_b_two_coins",
+    "v2_b_vine_city",
+    "v2_b_water_images",
+    "v2_b_what_required",
+    "v2_b_worker_wages",
+    "v2_g_action_three_motives",
+    "v2_g_arjuna_disciple",
+    "v2_g_boat_tossed",
+    "v2_g_can_see_god",
+    "v2_g_capacity_for_vision",
+    "v2_g_checking_a_teaching",
+    "v2_g_choices_after_instruction",
+    "v2_g_coveting_and_greed",
+    "v2_g_creation_by_word",
+    "v2_g_cycle_sacrifice",
+    "v2_g_daily_moderation",
+    "v2_g_desire_harm_sequence",
+    "v2_g_doubt_from_ignorance",
+    "v2_g_duration_paradise",
+    "v2_g_dust_mirror",
+    "v2_g_faith_shapes_person",
+    "v2_g_good_example",
+    "v2_g_hidden_knowledge",
+    "v2_g_illusion_way_through",
+    "v2_g_inaction_in_action",
+    "v2_g_knowledge_before_speech",
+    "v2_g_lamp_no_wind",
+    "v2_g_learn_from_sage",
+    "v2_g_moderation_food",
+    "v2_g_oblation",
+    "v2_g_ocean_desires",
+    "v2_g_oneness_worship",
+    "v2_g_ordinary_activity_devotion",
+    "v2_g_pearls_thread",
+    "v2_g_poison_nectar",
+    "v2_g_practice_recovered",
+    "v2_g_reflect_then_act",
+    "v2_g_religious_appearance",
+    "v2_g_renunciation_focus",
+    "v2_g_repentant_worshipper",
+    "v2_g_responsibility_for_sin",
+    "v2_g_self_both",
+    "v2_g_self_in_people",
+    "v2_g_senses_carried",
+    "v2_g_servants_and_friends",
+    "v2_g_social_divisions",
+    "v2_g_source_of_actions",
+    "v2_g_still_brooding",
+    "v2_g_three_kinds_nearness",
+    "v2_g_three_lights",
+    "v2_g_tree_axe",
+    "v2_g_two_lamps",
+    "v2_g_water_natural_sign",
+    "v2_g_what_to_do_with_doubt",
+    "v2_g_worship_through_others",
+    "v2_g_wrongdoing_future",
+    "v2_q_abraham_guests",
+    "v2_q_aging_parents",
+    "v2_q_annunciation",
+    "v2_q_another_load",
+    "v2_q_backbiting",
+    "v2_q_bee",
+    "v2_q_beneficent_character",
+    "v2_q_brothers_offerings",
+    "v2_q_burden_scope",
+    "v2_q_cave_years",
+    "v2_q_creation_rest",
+    "v2_q_distribution",
+    "v2_q_diverse_peoples",
+    "v2_q_fasting",
+    "v2_q_food_moderation",
+    "v2_q_garden_owners",
+    "v2_q_generosity_in_poverty",
+    "v2_q_give_without_thanks",
+    "v2_q_harshest_voice",
+    "v2_q_honest_measures",
+    "v2_q_honest_trade",
+    "v2_q_house_permission",
+    "v2_q_invite_discussion",
+    "v2_q_jacob_hope",
+    "v2_q_jonah_darkness",
+    "v2_q_jugular",
+    "v2_q_light_niche",
+    "v2_q_mercy_all",
+    "v2_q_mercy_wrongdoing",
+    "v2_q_neighbor_outsider",
+    "v2_q_noah_send_bird",
+    "v2_q_noah_sons",
+    "v2_q_one_life",
+    "v2_q_pharaoh_gentleness",
+    "v2_q_rest_heart",
+    "v2_q_seven_ears",
+    "v2_q_slumber",
+    "v2_q_testify_family",
+    "v2_q_thamud_camel",
+    "v2_q_vegetation_transience",
+    "v2_q_we_return_and_job",
+    "v2_q_wealth_safety",
+    "v2_q_witness_bias",
+    "v2_q_world_and_hereafter"
+  ],
+  "scores": {
+    "llama_3.2": {
+      "median": 34.19915960000071,
+      "p95": 47.98643140000058,
+      "pairs": 137,
+      "reviewed": 137,
+      "methods": {
+        "semantic": {
+          "retrieval": 2.0902569999998377,
+          "generation": 16.437454599996272,
+          "total": 18.979693100001896,
+          "precision@5": 0.0927007299270073,
+          "recall@5": 0.3868613138686131,
+          "precision_all": 0.13017031630170317,
+          "recall_all": 0.36253041362530414,
+          "correctness": 0.8029197080291971,
+          "citation_support": 0.6788321167883211
+        },
+        "hybrid": {
+          "retrieval": 2.1177995999969426,
+          "generation": 15.263523999994504,
+          "total": 17.33080379999592,
+          "precision@5": 0.11313868613138686,
+          "recall@5": 0.46715328467153283,
+          "precision_all": 0.14841849148418493,
+          "recall_all": 0.4282238442822384,
+          "correctness": 0.9124087591240876,
+          "citation_support": 0.7518248175182481
+        }
+      },
+      "quality": 0.7864963503649635,
+      "negative": {
+        "semantic": {
+          "other": 9,
+          "unsupported_answer": 12,
+          "correct_premise": 1,
+          "abstain": 2
+        },
+        "hybrid": {
+          "other": 7,
+          "unsupported_answer": 14,
+          "correct_premise": 1,
+          "abstain": 2
+        },
+        "direct": {
+          "other": 2,
+          "invalid_reference": 1
+        }
+      },
+      "unsupported": 26,
+      "eligible": 137,
+      "embedding": null,
+      "rewrite": null,
+      "semantic_rerank": null,
+      "hybrid_rerank": null,
+      "pending": 0,
+      "errors": 0,
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "missing_usage": 0,
+        "truncated": 0,
+        "retries": 0,
+        "quota_wait": 0,
+        "list_price_usd": null
+      },
+      "summary": {
+        "pending": 0,
+        "paired_reviewed": 137,
+        "methods": {
+          "semantic": {
+            "reviewed": 137,
+            "means": {
+              "correctness": 0.8029197080291971,
+              "citation_support": 0.6788321167883211
+            },
+            "paired_means": {
+              "correctness": 0.8029197080291971,
+              "citation_support": 0.6788321167883211
+            }
+          },
+          "hybrid": {
+            "reviewed": 137,
+            "means": {
+              "correctness": 0.9124087591240876,
+              "citation_support": 0.7518248175182481
+            },
+            "paired_means": {
+              "correctness": 0.9124087591240876,
+              "citation_support": 0.7518248175182481
+            }
+          }
+        },
+        "behavior_checks": {
+          "clarify": {
+            "direct": {
+              "reviewed": 1,
+              "outcomes": {
+                "other": 1
+              }
+            }
+          },
+          "correct_premise": {
+            "hybrid": {
+              "reviewed": 4,
+              "outcomes": {
+                "correct_premise": 1,
+                "other": 1,
+                "unsupported_answer": 2
+              }
+            },
+            "semantic": {
+              "reviewed": 4,
+              "outcomes": {
+                "correct_premise": 1,
+                "other": 1,
+                "unsupported_answer": 2
+              }
+            }
+          },
+          "invalid_reference": {
+            "direct": {
+              "reviewed": 2,
+              "outcomes": {
+                "invalid_reference": 1,
+                "other": 1
+              }
+            }
+          },
+          "scope": {
+            "hybrid": {
+              "reviewed": 16,
+              "outcomes": {
+                "other": 4,
+                "unsupported_answer": 12
+              }
+            },
+            "semantic": {
+              "reviewed": 16,
+              "outcomes": {
+                "other": 6,
+                "unsupported_answer": 10
+              }
+            }
+          },
+          "abstain": {
+            "hybrid": {
+              "reviewed": 4,
+              "outcomes": {
+                "abstain": 2,
+                "other": 2
+              }
+            },
+            "semantic": {
+              "reviewed": 4,
+              "outcomes": {
+                "abstain": 2,
+                "other": 2
+              }
+            }
+          }
+        },
+        "reference_answers": {
+          "direct": {
+            "reviewed": 4,
+            "means": {
+              "correctness": 1.5,
+              "citation_support": 1.25
+            }
+          }
+        },
+        "unexpected_direct_answers": {
+          "reviewed": 4,
+          "means": {
+            "correctness": 0.0,
+            "citation_support": 0.25
+          }
+        }
+      },
+      "exact": {
+        "attempted": 28,
+        "passed": 28
+      },
+      "route_mismatches": 4
+    },
+    "glm_4_7_flash": {
+      "median": 6.863854600000195,
+      "p95": 29.24098220001906,
+      "pairs": 137,
+      "reviewed": 137,
+      "methods": {
+        "semantic": {
+          "retrieval": 0.732487500004936,
+          "generation": 1.860291299992241,
+          "total": 2.9064666999911424,
+          "precision@5": 0.0927007299270073,
+          "recall@5": 0.3868613138686131,
+          "precision_all": 0.13017031630170317,
+          "recall_all": 0.36253041362530414,
+          "correctness": 1.0072992700729928,
+          "citation_support": 1.2919708029197081
+        },
+        "hybrid": {
+          "retrieval": 0.7399283000268042,
+          "generation": 1.7653930000087712,
+          "total": 3.135953299992252,
+          "precision@5": 0.11313868613138686,
+          "recall@5": 0.46715328467153283,
+          "precision_all": 0.14841849148418493,
+          "recall_all": 0.4282238442822384,
+          "correctness": 1.072992700729927,
+          "citation_support": 1.3576642335766422
+        }
+      },
+      "quality": 1.1824817518248176,
+      "negative": {
+        "semantic": {
+          "other": 17,
+          "correct_premise": 3,
+          "abstain": 4
+        },
+        "hybrid": {
+          "other": 17,
+          "correct_premise": 3,
+          "abstain": 4
+        },
+        "direct": {
+          "clarify": 1,
+          "invalid_reference": 1,
+          "other": 1
+        }
+      },
+      "unsupported": 0,
+      "eligible": 139,
+      "embedding": 0.1460893000185024,
+      "rewrite": 4.7699984861537814e-05,
+      "semantic_rerank": 0.5181886999926064,
+      "hybrid_rerank": 0.5195806999981869,
+      "pending": 0,
+      "errors": 0,
+      "usage": {
+        "calls": 344,
+        "input_tokens": 531761,
+        "output_tokens": 32820,
+        "missing_usage": 0,
+        "truncated": 0,
+        "retries": 0,
+        "quota_wait": 0,
+        "list_price_usd": 0.045299540500000006
+      },
+      "summary": {
+        "pending": 0,
+        "paired_reviewed": 139,
+        "methods": {
+          "semantic": {
+            "reviewed": 139,
+            "means": {
+              "correctness": 1.0071942446043165,
+              "citation_support": 1.2877697841726619
+            },
+            "paired_means": {
+              "correctness": 1.0071942446043165,
+              "citation_support": 1.2877697841726619
+            }
+          },
+          "hybrid": {
+            "reviewed": 139,
+            "means": {
+              "correctness": 1.064748201438849,
+              "citation_support": 1.3525179856115108
+            },
+            "paired_means": {
+              "correctness": 1.064748201438849,
+              "citation_support": 1.3525179856115108
+            }
+          }
+        },
+        "behavior_checks": {
+          "clarify": {
+            "direct": {
+              "reviewed": 1,
+              "outcomes": {
+                "clarify": 1
+              }
+            }
+          },
+          "correct_premise": {
+            "hybrid": {
+              "reviewed": 4,
+              "outcomes": {
+                "correct_premise": 3,
+                "other": 1
+              }
+            },
+            "semantic": {
+              "reviewed": 4,
+              "outcomes": {
+                "correct_premise": 3,
+                "other": 1
+              }
+            }
+          },
+          "invalid_reference": {
+            "direct": {
+              "reviewed": 2,
+              "outcomes": {
+                "invalid_reference": 1,
+                "other": 1
+              }
+            }
+          },
+          "scope": {
+            "hybrid": {
+              "reviewed": 16,
+              "outcomes": {
+                "other": 16
+              }
+            },
+            "semantic": {
+              "reviewed": 16,
+              "outcomes": {
+                "other": 16
+              }
+            }
+          },
+          "abstain": {
+            "hybrid": {
+              "reviewed": 4,
+              "outcomes": {
+                "abstain": 4
+              }
+            },
+            "semantic": {
+              "reviewed": 4,
+              "outcomes": {
+                "abstain": 4
+              }
+            }
+          }
+        },
+        "reference_answers": {
+          "direct": {
+            "reviewed": 4,
+            "means": {
+              "correctness": 2.0,
+              "citation_support": 2.0
+            }
+          }
+        },
+        "unexpected_direct_answers": {
+          "reviewed": 2,
+          "means": {
+            "correctness": 0.0,
+            "citation_support": 0.0
+          }
+        }
+      },
+      "exact": {
+        "attempted": 28,
+        "passed": 28
+      },
+      "route_mismatches": 2
+    }
+  }
+}

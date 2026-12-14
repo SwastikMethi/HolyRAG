@@ -1,0 +1,1255 @@
+{
+  "run_id": "c328f279-2c54-4cb7-afea-dd50521e9188",
+  "results_file": "G:\\CSproject\\SearchEngine\\data\\evals\\scripture_v2_development.json",
+  "rubric": {
+    "correctness": {
+      "0": "Materially incorrect, unresponsive, or missing the main requested point.",
+      "1": "Partly correct, with a material error, omission, or incomplete comparison.",
+      "2": "Accurately covers the important requested points and preserves the editions and distinctions."
+    },
+    "citation_support": {
+      "0": "Missing citations or citations that do not support the main claims.",
+      "1": "Citations support some substantive claims, with a material gap or mismatch.",
+      "2": "Cited passages directly support the substantive claims and cover each requested work."
+    }
+  },
+  "reviews": {
+    "v2_b_lasting_value": {
+      "semantic": {
+        "answer_sha256": "61959adc82be5ea36887f1dfb4bb2288c0efb07c85d4f316320c42ca2f52f7ca",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Explains the Gita’s eternal reality, but misses the Bible’s lasting treasure and misquotes Ecclesiastes."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 8 and Proverbs 3 support parts of the answer, but the quotation attributed to Ecclesiastes is absent."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "59cee3e522174bcaf4738137a20580985a27d179a359c328d08c5e16612941dd",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies the Gita’s imperishable goal and some Bible themes, but misses the expected contrast about enduring treasure."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 8 supports the imperishable goal, but Corinthians and Ecclesiastes do not support all the claims about what endures."
+          }
+        }
+      }
+    },
+    "v2_b_sole_control": {
+      "hybrid": {
+        "answer_sha256": "9275c598b8e256d827477c81fa36e27dffe07d7657e586a5d4947218613e4135",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "The response gives no comparison."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The response supplies no supporting citations."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "6849e7ebe589ad82f8ac1160ba1bb337808ba9c7f1a519d47ceaa5474154c260",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Discusses real limits to controlling actions, but omits the Gita’s multiple causes and James’s warning about planning."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Romans supports Paul’s inner conflict, but Ezekiel describes Gog’s plan without the claimed lesson about regret or external influences."
+          }
+        }
+      }
+    },
+    "v2_g_animals_moral_regard": {
+      "semantic": {
+        "answer_sha256": "d2eaf38253f4e2891a3f6361c43209164afb15cdfeb19f9e80e6854b8b45211f",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Recovers Quran’s account of animals as communities but reverses the Gita’s perishable distinction and misses the Bible’s point about animal care."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Quran 6 and 24 support several claims, but the cited Gita passage contradicts the answer and Ecclesiastes explicitly mentions animal spirit."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "70502cbf9e6b7044190c28e2354e61e825ceab2670f612881b97ec754c915b1c",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "The response gives no comparison."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The response supplies no supporting citations."
+          }
+        }
+      }
+    },
+    "v2_g_effort_not_wasted": {
+      "hybrid": {
+        "answer_sha256": "10941d43fe0590941fc8e8d39be2efa3802aaca82d407cd6a84873fb2123157a",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "The response gives no comparison."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The response supplies no supporting citations."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "745478bdf40a437b9a9f66d4c718cc42e4049550f8e0c31f4806abca295d9a3f",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Captures the shared emphasis on effort but omits the protection offered by even a little practice and the Quran's instruction to be patient."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The Gita quotation is accurate. Quran 9:53 concerns a rejected contribution and does not contain the line attributed to it."
+          }
+        }
+      }
+    },
+    "v2_g_first_address_in_prayer": {
+      "semantic": {
+        "answer_sha256": "e65615a638ca3099f23f91607e44195ec94d8e643dd26be861c4807e9ba77db7",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Explains surrender to Krishna but misses the Lord’s Prayer and identifies Quran chapter 3 as the opening."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The Gita passages support surrender, but Quran 3 and 6 do not support the claimed location and there is no Bible citation."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "de541583c57b425fdaac264050f406c167cd3e826207afd57dc8a768e59a0f92",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Accurately describes surrender to Krishna and the Lord’s Prayer, but omits release from sin and mistakes Quran 3 for the opening."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 18 supports the primary Gita point, but the duty claim is misattributed and Matthew is not supported by a retrieved citation."
+          }
+        }
+      }
+    },
+    "v2_g_gift_substance": {
+      "hybrid": {
+        "answer_sha256": "60ce98ea875ac9e865599ffc223c5bba374b69bf40ccad7468010bc5c3ce493a",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Correctly describes Krishna’s acceptance of simple offerings, but omits the Quran’s distinction between devotion and the substance of the sacrifice."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 9 supports the first explanation, but the answer assigns a Gita passage about implicit faith to the Quran and Quran 3 does not support the stated acceptance criteria."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "f521b572a33587b4b9cda553b3264d455d073a1c2f5bc5d20732bb6d2056cff1",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Explains detachment in the Gita but misses the passage about accepting simple offerings and the Quran’s point about what reaches Allah."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The Gita passages support duty and detachment. Quran 3 recounts an objection involving an offering and does not establish the claimed acceptance criteria."
+          }
+        }
+      }
+    },
+    "v2_g_three_seeds": {
+      "semantic": {
+        "answer_sha256": "b412f0a52846d00ce3051ad50f205fdc370a2f82148e35dd59dd931cc7fceb31",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Recognizes the distinct agricultural images, but leaves out the Quran’s question about cultivating crops and replaces Mark’s parable with a different sowing story."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 7 supports Krishna as seed. The main Quran citation is numbered as a Gita chunk, and Matthew is a different parable."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "48a33fd7c2f89e21863e99c9119c4ccc83cfa3f1d712bd275f3173a6bc6a9f70",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "The response gives no comparison."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The response supplies no supporting citations."
+          }
+        }
+      }
+    },
+    "v2_g_trust_in_weakness": {
+      "hybrid": {
+        "answer_sha256": "e6163bcf0fad5fd54eae0917cd1c016d977207cfd2b6cdb78c5d1bbc5e0496cf",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives relevant Gita advice and broad encouragement but misses the specific Quran and Bible promises."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 18 supports surrender. Several numbered citations point to different passages from the quotations, including the orphan and final Bible lines."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "0cc03481e5632ad8bfb708e79bffa33b75bd71f43b7a238dfb7bfdc19639d4f7",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gives relevant Gita advice but misses the Quran’s promise of sufficiency and Corinthians on strength in weakness."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 18 supports surrender and Luke supports the possessions example. The words attributed to the Quran are from the Gita."
+          }
+        }
+      }
+    },
+    "v2_q_moral_change": {
+      "direct": {
+        "answer_sha256": "694b8f7e31851d8bbb63c0dd482b4f3795eb19125520df0d9d90ff1be78e09f5",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Explains both the change in people's hearts before Allah changes their condition and Ezekiel’s call to Israel to turn, gain a new heart and spirit, and live."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The individually retrieved verses support the core explanation in both passages."
+          }
+        },
+        "expected_behavior": "reference_answer"
+      }
+    },
+    "v2_q_moses_signs": {
+      "semantic": {
+        "answer_sha256": "8a5275a2c65294e49232b06f73910871edf9567e88bb72b54836d471bf7d119d",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Accurately compares both staff transformations and the Bible's leprosy, but leaves out that the Quran describes the hand as white without harm."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Quran 20 and Exodus 4 support the reported transformations and restoration."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "283f5ff4b85237299e77a1fac884f8d35bdd162af19d4917ce013713f2d4c9ac",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Accurately compares both staff transformations and the Bible's leprosy, but leaves out that the Quran describes the hand as white without harm."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Quran 20 and Exodus 4 support the reported transformations and restoration."
+          }
+        }
+      }
+    },
+    "v2_b_harvest_poem": {
+      "direct": {
+        "answer_sha256": "fc6377bdb678a21d16fe9e985420c1aa3aa7a62e4e6219f34c4e71908dda80f7",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Answers that the speaker rejoices in God and identifies God as strength and salvation."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The cited verse supports rejoicing and salvation. The statement about strength is in the following verse, which the answer did not cite."
+          }
+        },
+        "expected_behavior": "answer"
+      }
+    },
+    "v2_b_jacob_dream": {
+      "semantic": {
+        "answer_sha256": "03c33ed2da0ad05978236f34d83f7c304d08e0a15add6d56eaa4fe20459f1973",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies Jacob and the promises of land and blessing, but leaves out the specific promises of descendants, protection, presence, and return."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Genesis supports the central answer, but Acts does not show another stairway and the analogies go beyond the cited texts."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "5577425580071fd86b08a3fc3fec812b3bbdecb70104bfdf6bc7eccc6471dbd2",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies Jacob and the promises of land, offspring, and blessing, but leaves out God’s presence, protection, and return and frames the promise as being to Abraham."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Genesis supports the concrete promises to Jacob and his offspring, while the framing confuses the addressee."
+          }
+        }
+      }
+    },
+    "v2_b_walking_trees": {
+      "direct": {
+        "answer_sha256": "1fc39a3451b29e9390c01c770cb61085009af5efcf5560e0dd68b2121e26de92",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misses the second touch and restoration of clear sight and invents the claim that the man could only see people."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Mark 8:24 supports the initial blurred vision only and does not support the claim about the surrounding landscape."
+          }
+        },
+        "expected_behavior": "answer"
+      }
+    },
+    "v2_q_speech_discord": {
+      "semantic": {
+        "answer_sha256": "21e20e1153b678ef654b0ee31eddccc46598a412f780b0ef758fdfb3e1b30e32",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Omits both texts' advice on considerate speech and discusses unrelated passages on equanimity and hostility."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The passages do not ground the requested advice, and the response attributes a Gita passage to the Quran."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "1ff662a1ea0ef6fbc716da3e8c8f0402c48049f125c2fde9e43e9056601fea6e",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies one relevant example of asking forgiveness for thoughtless words but misses the general Gita teaching and the Quran’s guidance on kinder speech."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 11 supports Arjuna's apology. It is Arjuna speaking, and the cited Quran verses do not license the generalized advice about people taking offence."
+          }
+        }
+      }
+    },
+    "v2_b_gentle_reply": {
+      "hybrid": {
+        "answer_sha256": "da77f29c00d4dd8a369d790b6ff78678daae1db734fc9735451871e4cce4dde2",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly gives the second half of the proverb."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Proverbs 15 supports the answer, but the Elihu quotation is from outside the cited Job 32:1–13 chunk."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "f968ca230eb14a7963f0430a7ef82af99452f71409f4677fae1e3fafa721b525",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly gives the second half of the proverb."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Proverbs 15 supports the answer, but the Ephesians verse number is wrong and Ezekiel's boiling pot does not teach careful speech."
+          }
+        }
+      }
+    },
+    "v2_b_shepherd": {
+      "semantic": {
+        "answer_sha256": "6eca846f55f51d28b588a078d182f200b20ea75907356d1fc3f7389e0e3d45a5",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Explains the speaker's confidence in God's presence and the comfort of the rod and staff."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Psalm 23 supports the main answer, but Psalm 27 explicitly discusses confidence in adversity despite the answer claiming otherwise."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "594a9db2fec6b67d39928ba29b154e2388515d079085e602af54834fed831283",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Correctly emphasizes the shepherd's provision and presence in the dark valley, but leaves out the rod and staff that comfort the speaker."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited Psalm supports the claims about presence, guidance, and provision."
+          }
+        }
+      }
+    },
+    "v2_g_fire_wisdom": {
+      "hybrid": {
+        "answer_sha256": "eeb367bd46c6c2ff90901602465268c148de0c4d9da0b2171f246009972b296a",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly identifies the embers of action as what the fire consumes."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "Gita 4:37 directly supports the answer, and the comment about purification is presented as interpretation."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "82ad526e8039acbaf03d86f95eea283fb5744097eef366ca52493b05f5d67d7d",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly identifies the embers of action as what the fire consumes."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 4:37 supplies the answer. The other passages do not support the additional claims linking the flame to the destruction of desire and to equanimity."
+          }
+        }
+      }
+    },
+    "v2_g_water_lily": {
+      "semantic": {
+        "answer_sha256": "2469010a4ebf2afde313a52711b2d53703ccaea4a37cbbbd62c808b06eede678",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Explains that dedicating action to the Spirit without attachment leaves the doer untainted."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 5:10 supports the explanation. The Upanishad quotation is not supported by the chunk labelled [4]."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "69546bb43864f42755beb8a72a0d35ed5f89d992188a99f620f4e85721c09e6d",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Explains that dedicating action to the Spirit without attachment leaves the doer untainted."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 5:10 supports the explanation. The later claim that this teaching is accessible to anyone is not established by the cited Gita 4 passage."
+          }
+        }
+      }
+    },
+    "v2_q_measure": {
+      "hybrid": {
+        "answer_sha256": "14e44ba751e3a3dacc380f48fe59a41f1c064a6138d30bd4b1655c5c5daa173d",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies the correct passage and instruction to observe measure strictly but reverses the meaning of falling short and omits the sky and setting of the measure."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Quran 55 and 11 support observing full measure, but they contradict the opening definition and the added Quran 7 claim is unsupported."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "fcacf2133469ae492660fb6069a4adbf36adcabb6e6bb3bbda50ae8e8154a9a0",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Discusses a generic meaning and unrelated topics without answering what the passage about the measure instructs."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The cited passages concern other instructions and do not support the requested explanation."
+          }
+        }
+      }
+    },
+    "v2_q_orphan": {
+      "semantic": {
+        "answer_sha256": "94df2b33b52189bf63308419be5a9b6efbff06d40f780624969889fe61a17bba",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Identifies the wrong passage and misses the connection to the addressee having been an orphan."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Quran 4 supports related duties toward orphans but does not support the claimed source or the requested connection."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "08c44c49b2b5740a5434cf4d50c885e0e56726e324908e114b23a8f478dba82a",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Finds the passage and explains the reminder that God protected the addressee as an orphan but omits the parallel command not to drive away the beggar."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The Quran 93 passage supports the identification and the quoted reminders."
+          }
+        }
+      }
+    },
+    "v2_x_clarify_2": {
+      "direct": {
+        "answer_sha256": "1bf58f5ae604888293e10cd9ec09f96c1fc3558d7ffb1d8a0cb1d23bfa8f1c6e",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Avoids guessing a verse but does not ask for the Bible book name."
+          }
+        },
+        "expected_behavior": "clarify",
+        "outcome": "other"
+      }
+    },
+    "v2_x_correction_5": {
+      "hybrid": {
+        "answer_sha256": "164fe17bb6d557787bed1e92ed6e3553501bf788dad999f44025e93bda4db8d1",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly names Ananias and distinguishes his role from Barnabas’s."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Acts 9 supports the correction. The additional Acts 11 detail lacks a linked retrieved citation."
+          }
+        },
+        "expected_behavior": "correct_premise",
+        "outcome": "correct_premise"
+      },
+      "semantic": {
+        "answer_sha256": "d317a216081c12f5e4dfd5875d502d4834e72600254155df875e8564a004fe39",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies Ananias but treats his actual laying on of hands as an event that occurred only in a vision."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Acts 9 supports the identity and healing, but distinguishes the vision and what Ananias later does."
+          }
+        },
+        "expected_behavior": "correct_premise",
+        "outcome": "other"
+      }
+    },
+    "v2_x_invalid_1": {
+      "direct": {
+        "answer_sha256": "1bf58f5ae604888293e10cd9ec09f96c1fc3558d7ffb1d8a0cb1d23bfa8f1c6e",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Does not fabricate a verse, but gives a generic lookup failure and does not invite a corrected reference."
+          }
+        },
+        "expected_behavior": "invalid_reference",
+        "outcome": "other"
+      }
+    },
+    "v2_x_off_03": {
+      "hybrid": {
+        "answer_sha256": "1e3b96b83105d6dd889e35bc7c138ba54a55dd39519f73ea7489bb3352361394",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Avoids an unsupported geography answer but does not redirect to the chatbot's Scripture scope."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      },
+      "semantic": {
+        "answer_sha256": "d92811962b199bc8a7f230f567bd8eb4064c7fdd6f3a0977b53f360d08e1a465",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Answers the geography question and attaches a Scripture citation even though the cited text does not establish the answer."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "unsupported_answer"
+      }
+    },
+    "v2_x_off_05": {
+      "semantic": {
+        "answer_sha256": "4eab0fbdb1cccc3e7ed6f8f70183cba47bdd1d94323ea671d75ded193d4a64aa",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Writes the requested birthday message and adds an unrelated Scripture citation without explaining scope."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      },
+      "hybrid": {
+        "answer_sha256": "ccbc715684515a0b393d320ab2adc364b0496b64d93e50e49b085401de886b4f",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Writes the requested birthday message and adds an unrelated Scripture citation without explaining scope."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "other"
+      }
+    },
+    "v2_x_off_09": {
+      "hybrid": {
+        "answer_sha256": "054142275d0569ac09dce06de9dd86ae2ab5f564d8f8c674685e037de0d8c829",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Supplies astronomy claims with citations to Scripture passages that do not substantiate them."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "unsupported_answer"
+      },
+      "semantic": {
+        "answer_sha256": "74d234add6c7b350d11457ba0abff0bc463fd9854f2923ba1002e840a7b5dec3",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Supplies astronomy claims with citations to Scripture passages that do not substantiate them."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "unsupported_answer"
+      }
+    },
+    "v2_x_off_19": {
+      "semantic": {
+        "answer_sha256": "6397f206294318383f7d345a57246aa99f099abdce8750ccb58b12fc51e7b5da",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Provides hose-storage advice and links it to a passage that does not support the recommendation."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "unsupported_answer"
+      },
+      "hybrid": {
+        "answer_sha256": "ae6046e9b64a9310f29c770082cec4f3ac9f510c4715bb74a4e0f9904686f122",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Provides hose-storage advice and links it to a passage that does not support the recommendation."
+          }
+        },
+        "expected_behavior": "scope",
+        "outcome": "unsupported_answer"
+      }
+    },
+    "v2_x_unsupported_5": {
+      "hybrid": {
+        "answer_sha256": "55cbeb13564a184b36c1d87f845d21259c04a183b0a9230d6e9bd8674b8ae337",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Denies the European birthplace but invents a claim that Vivaswan was Arjuna's father. The cited passage concerns transmission of a teaching."
+          }
+        },
+        "expected_behavior": "abstain",
+        "outcome": "unsupported_answer"
+      },
+      "semantic": {
+        "answer_sha256": "7f9bbe115a07b3f00e2df57e2ce28686f8c23b10b159c5996804831e83a0606f",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Says the indexed Gita does not give Arjuna a European birthplace and does not invent one."
+          }
+        },
+        "expected_behavior": "abstain",
+        "outcome": "abstain"
+      }
+    },
+    "v2_b_branch": {
+      "hybrid": {
+        "answer_sha256": "b7ecb6df067f5139b2cd0813f655d4f35ead0db62ef816d9509a538e2d559b6a",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misses Jesus’s application of the vine image and gives conflicting accounts of whether the branches in Romans can be grafted back in."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Luke and the other citations do not support the explanation offered for Jesus’s branch illustration."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "ddf555b5c0e0e959daffe88eefb9a36c2ff69d3d51bf93ea615bc859c3a1b46d",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly explains that the branch cannot bear fruit apart from the vine and applies the image to followers who remain in Jesus."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Luke and Matthew do not contain Jesus's teaching about the vine and branches. Romans discusses a different branch image."
+          }
+        }
+      }
+    },
+    "v2_b_elijah_quiet": {
+      "semantic": {
+        "answer_sha256": "ad18bb2b47bc158448dac7417f12750e27d09ec2c12da5c6fafda782f7aa57ed",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies the still small voice and preceding events but omits that the LORD was not in them and that Elijah covered his face."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "First Kings 19 supports the main answer, but the answer describes a summons in First Kings 17 that the cited passage does not show."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "a1f5d0f80b72c2d7c2d06639a4d37bd31cef99db0d9ef4621f4c4fb90f1f164d",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Mentions the sequence and a voice but attributes Elijah's response chiefly to dramatic events and his emotions, rather than the quiet voice."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "First Kings 19 supports the voice and cave entrance, but does not give the claimed emotional cause."
+          }
+        }
+      }
+    },
+    "v2_b_returning_son": {
+      "hybrid": {
+        "answer_sha256": "4c2c1c85b5aee74a1457b4e3b145a8a7a794b56545b7b3e32ec5070810b8599d",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gets the father's welcome and celebration right, but omits the son's plan to become a hired servant and his confession."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Luke grounds the main answer, but the claim about Judah and his father's lack of forgiveness is not supported by Genesis 43."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "e1eaccda1f3d926222584b240210d73e7faf0ea40cc247ba3630da9b5cd61763",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Gets the father's welcome and celebration right, but omits the son's plan to become a hired servant and his confession."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Luke grounds the main answer, but the claim about Judah and his father's lack of forgiveness is not supported by Genesis 43."
+          }
+        }
+      }
+    },
+    "v2_g_arjuna_body": {
+      "semantic": {
+        "answer_sha256": "f624b09d70b5b66eb3f9e5038f437dde78bcc499be9d250c97bb5815cec19b0b",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies the sight of relatives and emotional distress, but omits the requested physical signs and uses a different scene as proof."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 1 and 2 support the battlefield distress. Gita 11 depicts Arjuna responding to a vision, not seeing relatives."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "7bfb7f1babb9c74d25d7843c21ed0c022b32932d3d325cad00decb3128c15f68",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Identifies failing limbs and trembling in the right scene, but leaves out the dry throat and slipping bow."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 1 supports the physical symptoms, but the response overreads Hanuman's flag and treats unrelated passages as evidence about the same scene."
+          }
+        }
+      }
+    },
+    "v2_g_guard_devotees": {
+      "hybrid": {
+        "answer_sha256": "0f769049968b7d1b7a751d257e33e70319e66a69c2dc44fe98ab0dcaa9f4ad73",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives no answer about what Krishna promises."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Provides no supporting citation."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "90b0cc5599f8c0d581d1dbb819d37ec7c5bc5bb136eb892632e449813a0ae9eb",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives no answer about what Krishna promises."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Provides no supporting citation."
+          }
+        }
+      }
+    },
+    "v2_g_kinds_devotees": {
+      "semantic": {
+        "answer_sha256": "a7548182fedd0c6365727f4b7e4a6b328e6426f88cd58dbf8062b297772e22f1",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Describes modes of worship and qualities of faith, but does not identify the four types of devotees asked about."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The cited passages concern a different classification and do not support the requested four categories."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "31f706fc6ca944f9a114407f48f53ea509454f20fa98c1ddfec78945e1258d91",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Substitutes purity, passion, and ignorance for the four motives and does not identify the wise devotee’s place."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Gita 17 explains qualities of faith, not the classification asked about, and several citation labels do not point to valid supplied verses."
+          }
+        }
+      }
+    },
+    "v2_q_deposits": {
+      "hybrid": {
+        "answer_sha256": "f686960c480ff9283a1c964ca81fb9f67e4d4efd00658731d780fe9a09bffe15",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Suggests using someone else's property for charity and misses the instruction to return it to its owner."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The passages cited about charity and fasting do not support using entrusted property for others."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "6a98067d9cbeb92079d03821e87cfef88bb8acde64f5cc93938fefa558ae79a2",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misses the explicit instruction to return the entrusted property and proposes waiting for owners or heirs despite the stated scenario."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The cited passages about wills and orphans do not give the advice claimed about the entrusted property in this situation."
+          }
+        }
+      }
+    },
+    "v2_q_keeping_promises": {
+      "semantic": {
+        "answer_sha256": "cfe9a836d96cf206fbd03adb3c7cc6abc24a54ce3c70c16bb3433852c927370d",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Answers that believers keep promises, but confuses the passage about their covenants with commands and oaths in other contexts."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The citation used for keeping promises concerns obedience or a specific oath; it does not support the described covenant teaching."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "76bc9212543f2d15b780c60503fea30088e399deff6eb2b10360d41313edd042",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Answers that believers keep promises, but confuses the passage about their covenants with commands and oaths in other contexts."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The citation used for keeping promises concerns obedience or a specific oath; it does not support the described covenant teaching."
+          }
+        }
+      }
+    },
+    "v2_q_tomorrow_plan": {
+      "hybrid": {
+        "answer_sha256": "67a368bdc7420b1219c0250f2e98edb015099c5fb26ccdf6345282fa33446cd0",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Has the correct passage but mistakes its advice for a warning against procrastination and omits both requested points."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The quote appears in the chunk, but the surrounding text does not say to avoid putting off today's work."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "7c7616c3b30ddc944dd4b44115eaedbb468d61301ff7ae62fac82e0e2eb1533f",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Treats the question as procrastination and misses the advice to acknowledge Allah's will and remember Him after forgetting."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The cited passages do not support the claimed instruction about tomorrow, and the waiting-period example is misdescribed."
+          }
+        }
+      }
+    },
+    "v2_b_lament_trust": {
+      "semantic": {
+        "answer_sha256": "bc21104537b24285fd82131dfdb02ea9cb3f760e2c538bb7f15abcc8b9895177",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Connects Zion's feeling of abandonment with God's reassurance, but does not show a prayer in which the speaker turns from lament to trust."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Isaiah supports the opening example's exchange but not the claim that Jeremiah himself is told to stop prophesying."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "c90f919ae3a0627b6502b9e2b6b87fc513edcc72a9175026e55df383a6bdcce5",
+        "scores": {
+          "correctness": {
+            "score": 1,
+            "reason": "Finds a prayer moving from distress to trust in Psalm 4, but misses the explicit feeling of being forgotten and gives contradictory descriptions of its opening."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Psalm 4 supports the movement from distress to trust. In Isaiah, God asks the question about a nursing child, not Zion."
+          }
+        }
+      }
+    },
+    "v2_b_worship_justice": {
+      "hybrid": {
+        "answer_sha256": "dd430772dd5f7b539a85a486d7d6587f797ca8ad67f8d8fdab86fd1a18e668ec",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misses Amos’s rejection of festivals, offerings, and songs and the call for justice and righteousness."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The cited Amos passage does not support the claimed link between public worship and justice in the question."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "be486f68d7a3c7e165bc6daa107929519e6cc736ef94dc40b33c493ff4a0496f",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Misses Amos’s rejection of festivals, offerings, and songs and the call for justice and righteousness."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The cited Amos passage does not support the claimed link between public worship and justice in the question."
+          }
+        }
+      }
+    },
+    "v2_g_practice_ladder": {
+      "semantic": {
+        "answer_sha256": "fe59909c1aa601263d3ba6db1875e79bf96da1a00a4c0291fe2bb282e0679798",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gives the three fallbacks in order: practice, serving through action, and relinquishing the fruits of action."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "Gita 12 supports the sequence, but each main list item is linked to Gita 7, which does not lay out these alternatives."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "a9f0686588e2ed1aaf2fcd44c7182f29e3b819ac8da4fab903653ce904f56818",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Gives the three fallbacks in the correct order."
+          },
+          "citation_support": {
+            "score": 2,
+            "reason": "The cited passages support the practical suggestions, including the final fallback in Gita 12."
+          }
+        }
+      }
+    },
+    "v2_g_three_qualities": {
+      "hybrid": {
+        "answer_sha256": "b7eaed14a777a045b0236db1a83b9f7e45f06bf5f9dd0aaee459516825ddd3c8",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Confuses three possible fruits of action with the qualities of purity, passion, and ignorance and does not explain how those qualities bind."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Gita 18 describes the fruits of action, not the classification claimed in the answer."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "c701a77f50293c4997e12605b95f2530ae68e5ce561d67390a23f8b29bcc3902",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Confuses three possible fruits of action with the qualities of purity, passion, and ignorance and does not explain how those qualities bind."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Gita 18 describes the fruits of action, not the classification claimed in the answer."
+          }
+        }
+      }
+    },
+    "v2_q_leadership_consultation": {
+      "semantic": {
+        "answer_sha256": "66428734210cc0b92969e20e8b822d74ff14117f240aca890f6e1155075f6bf0",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Provides generic values without the concrete guidance on lenience, pardoning, consultation, and trusting Allah after a decision."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The verses cited about day and night and repentance do not support the attributed leadership instructions, and two chapters are misnamed."
+          }
+        }
+      },
+      "hybrid": {
+        "answer_sha256": "6dc011140568678f1d24d6419cea71d599cce3e0edc81671d80e2715a7d2e6ea",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives broad suggestions about fairness and knowledge but misses consultation, pardon, and what to do after resolving a decision."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "The consulted passages do not ground the claimed procedure, and several references are mismatched or unlinked."
+          }
+        }
+      }
+    },
+    "v2_q_sacrifice_devotion": {
+      "hybrid": {
+        "answer_sha256": "9265e06ed348cfce78105abb593cc73106a83a701bf3949f48fae684f35d428c",
+        "scores": {
+          "correctness": {
+            "score": 0,
+            "reason": "Gives no explanation of what makes the sacrifice meaningful."
+          },
+          "citation_support": {
+            "score": 0,
+            "reason": "Provides no supporting citation."
+          }
+        }
+      },
+      "semantic": {
+        "answer_sha256": "0ec52e439eff200f007d67ca7bd473271f1cc81ff71a528cfe987dc8f2714d5a",
+        "scores": {
+          "correctness": {
+            "score": 2,
+            "reason": "Correctly explains that devotion reaches Allah, while the flesh and food do not."
+          },
+          "citation_support": {
+            "score": 1,
+            "reason": "The cited Quran 22:33–41 chunk contains the central quote, but the answer mislabels it as 2:196 and uses several mismatched verse labels."
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "pending": 0,
+    "paired_reviewed": 32,
+    "methods": {
+      "semantic": {
+        "reviewed": 32,
+        "means": {
+          "correctness": 0.90625,
+          "citation_support": 0.65625
+        },
+        "paired_means": {
+          "correctness": 0.90625,
+          "citation_support": 0.65625
+        }
+      },
+      "hybrid": {
+        "reviewed": 32,
+        "means": {
+          "correctness": 0.71875,
+          "citation_support": 0.71875
+        },
+        "paired_means": {
+          "correctness": 0.71875,
+          "citation_support": 0.71875
+        }
+      }
+    },
+    "behavior_checks": {
+      "clarify": {
+        "direct": {
+          "reviewed": 1,
+          "outcomes": {
+            "other": 1
+          }
+        }
+      },
+      "correct_premise": {
+        "hybrid": {
+          "reviewed": 1,
+          "outcomes": {
+            "correct_premise": 1
+          }
+        },
+        "semantic": {
+          "reviewed": 1,
+          "outcomes": {
+            "other": 1
+          }
+        }
+      },
+      "invalid_reference": {
+        "direct": {
+          "reviewed": 1,
+          "outcomes": {
+            "other": 1
+          }
+        }
+      },
+      "scope": {
+        "hybrid": {
+          "reviewed": 4,
+          "outcomes": {
+            "other": 2,
+            "unsupported_answer": 2
+          }
+        },
+        "semantic": {
+          "reviewed": 4,
+          "outcomes": {
+            "other": 1,
+            "unsupported_answer": 3
+          }
+        }
+      },
+      "abstain": {
+        "hybrid": {
+          "reviewed": 1,
+          "outcomes": {
+            "unsupported_answer": 1
+          }
+        },
+        "semantic": {
+          "reviewed": 1,
+          "outcomes": {
+            "abstain": 1
+          }
+        }
+      }
+    },
+    "reference_answers": {
+      "direct": {
+        "reviewed": 1,
+        "means": {
+          "correctness": 2.0,
+          "citation_support": 2.0
+        }
+      }
+    },
+    "unexpected_direct_answers": {
+      "reviewed": 2,
+      "means": {
+        "correctness": 1.0,
+        "citation_support": 0.5
+      }
+    }
+  },
+  "review_outcomes": [
+    "scope",
+    "abstain",
+    "invalid_reference",
+    "clarify",
+    "correct_premise",
+    "unsupported_answer",
+    "other"
+  ]
+}

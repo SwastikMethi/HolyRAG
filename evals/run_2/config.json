@@ -1,0 +1,59 @@
+{
+  "encoder": "snowflake",
+  "embedding_model": "snowflake-arctic-embed:latest",
+  "suite_sha256": "f67d2eb70569b5f3e5fe39837f5c97e776dba35b5c850034151e4eed166ab12d",
+  "index_sha256": "2eb36e9c5376908fcddb7516baef69a1a30fddbe942fa17e6dde03ab1257d0d7",
+  "models": {
+    "gemma_4_26b": {
+      "provider": "cloudflare",
+      "chat_model": "@cf/google/gemma-4-26b-a4b-it",
+      "temperature": 0,
+      "max_output_tokens": 512,
+      "reasoning_effort": null,
+      "enable_thinking": false
+    },
+    "gpt_oss_20b": {
+      "provider": "cloudflare",
+      "chat_model": "@cf/openai/gpt-oss-20b",
+      "temperature": 0,
+      "max_output_tokens": 512,
+      "reasoning_effort": "low",
+      "enable_thinking": null
+    },
+    "gpt_oss_120b": {
+      "provider": "groq",
+      "chat_model": "openai/gpt-oss-120b",
+      "temperature": 0,
+      "max_output_tokens": 512,
+      "reasoning_effort": "low",
+      "enable_thinking": null
+    },
+    "glm_4_7_flash": {
+      "provider": "cloudflare",
+      "chat_model": "@cf/zai-org/glm-4.7-flash",
+      "temperature": 0,
+      "max_output_tokens": 512,
+      "reasoning_effort": null,
+      "enable_thinking": false
+    }
+  },
+  "rates_usd_per_million": {
+    "gemma_4_26b": [
+      0.1,
+      0.3
+    ],
+    "gpt_oss_20b": [
+      0.2,
+      0.3
+    ],
+    "gpt_oss_120b": [
+      0.33,
+      0.71
+    ],
+    "glm_4_7_flash": [
+      0.0605,
+      0.4
+    ]
+  },
+  "target_seconds": 10
+}

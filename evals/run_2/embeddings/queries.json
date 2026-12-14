@@ -1,0 +1,402 @@
+{
+  "v2_b_lasting_value": [
+    "Which parts of the Bible and Bhagavad Gita would you use to compare how they talk about what lasts?",
+    "Which parts of the Bible and Bhagavad Gita would you use to compare how they talk about what lasts?",
+    [
+      "gita",
+      "bible"
+    ],
+    false
+  ],
+  "v2_b_sole_control": [
+    "Compare the Gita and the Bible on why I shouldn't assume a good plan is entirely under my control.",
+    "Compare the Gita and the Bible on why I shouldn't assume a good plan is entirely under my control.",
+    [
+      "gita",
+      "bible"
+    ],
+    false
+  ],
+  "v2_g_animals_moral_regard": [
+    "Do the Gita, Quran, and Bible give animals a place in how people should see the world? Could you compare one relevant passage from each?",
+    "Do the Gita, Quran, and Bible give animals a place in how people should see the world? Could you compare one relevant passage from each?",
+    [
+      "gita",
+      "quran",
+      "bible"
+    ],
+    false
+  ],
+  "v2_g_effort_not_wasted": [
+    "The Gita says “endeavour is never wasted.” Is that the same as the Quran's line that Allah doesn't lose “the wages of the good”?",
+    "The Gita says “endeavour is never wasted.” Is that the same as the Quran's line that Allah doesn't lose “the wages of the good”?",
+    [
+      "gita",
+      "quran"
+    ],
+    false
+  ],
+  "v2_g_first_address_in_prayer": [
+    "Can you compare how the Gita, the opening of the Quran, and the Lord's Prayer express surrender to God?",
+    "Can you compare how the Gita, the opening of the Quran, and the Lord's Prayer express surrender to God?",
+    [
+      "gita",
+      "quran"
+    ],
+    false
+  ],
+  "v2_g_gift_substance": [
+    "Is Krishna accepting an offering for the same reason that Allah accepts a sacrifice in the Quran? How do the Gita and Quran explain it?",
+    "Is Krishna accepting an offering for the same reason that Allah accepts a sacrifice in the Quran? How do the Gita and Quran explain it?",
+    [
+      "gita",
+      "quran"
+    ],
+    false
+  ],
+  "v2_g_three_seeds": [
+    "The Gita calls Krishna an “eternal seed.” Compare that with the Quran's question “are We the Fosterer” and the Bible story about a man casting seed. Are they making the same point?",
+    "The Gita calls Krishna an “eternal seed.” Compare that with the Quran's question “are We the Fosterer” and the Bible story about a man casting seed. Are they making the same point?",
+    [
+      "gita",
+      "quran",
+      "bible"
+    ],
+    false
+  ],
+  "v2_g_trust_in_weakness": [
+    "What do the Gita, Quran, and Bible offer someone who feels they can't handle their obstacles alone?",
+    "What do the Gita, Quran, and Bible offer someone who feels they can't handle their obstacles alone?",
+    [
+      "gita",
+      "quran",
+      "bible"
+    ],
+    false
+  ],
+  "v2_q_moral_change": [
+    "Compare Quran 13:11 and Ezekiel 18:30–32. Who is asked to change, and what changes?",
+    "Compare Quran 13:11 and Ezekiel 18:30–32. Who is asked to change, and what changes?",
+    [
+      "quran"
+    ],
+    true
+  ],
+  "v2_q_moses_signs": [
+    "What happens to Moses’ staff and hand in the Quran compared with the Bible? Are the signs described in the same way?",
+    "What happens to Moses’ staff and hand in the Quran compared with the Bible? Are the signs described in the same way?",
+    [
+      "quran",
+      "bible"
+    ],
+    false
+  ],
+  "v2_b_send_me": [
+    "For my notes, could you quote Isaiah 6:8 on its own?",
+    "For my notes, could you quote Isaiah 6:8 on its own?",
+    [],
+    true
+  ],
+  "v2_b_word_beginning": [
+    "Give me John 1:1–3 from the WEB as a single block.",
+    "Give me John 1:1–3 from the WEB as a single block.",
+    [
+      "bible"
+    ],
+    true
+  ],
+  "v2_g_supreme_witness": [
+    "I'd like to read the exact words of Gita 13:23.",
+    "I'd like to read the exact words of Gita 13:23.",
+    [
+      "gita"
+    ],
+    true
+  ],
+  "v2_g_welcome_paths": [
+    "Can you quote Gita 4:11 in the Purohit translation?",
+    "Can you quote Gita 4:11 in the Purohit translation?",
+    [
+      "gita"
+    ],
+    true
+  ],
+  "v2_q_exact_20_114": [
+    "I need the exact wording of Koran 20:114.",
+    "I need the exact wording of Koran 20:114.",
+    [
+      "quran"
+    ],
+    true
+  ],
+  "v2_q_exact_67_list": [
+    "Copy out Quran 67:2, 4, 5, with their verse numbers.",
+    "Copy out Quran 67:2, 4, 5, with their verse numbers.",
+    [
+      "quran"
+    ],
+    true
+  ],
+  "v2_x_cross_lookup_4": [
+    "Text only, please: Bhagavad Gita 9:29; Quran 91:8–9; Hosea 6:6.",
+    "Text only, please: Bhagavad Gita 9:29; Quran 91:8–9; Hosea 6:6.",
+    [
+      "gita",
+      "quran"
+    ],
+    true
+  ],
+  "v2_b_harvest_poem": [
+    "The speaker says, \"Yet I will rejoice in the Lord, I will be joyful in the Lord, for he is my strength and to be my salvation; the Lord God is my portion—my cup of blessing.\" (Habakkuk 3:18)",
+    "The speaker says, \"Yet I will rejoice in the Lord, I will be joyful in the Lord, for he is my strength and to be my salvation; the Lord God is my portion—my cup of blessing.\" (Habakkuk 3:18)",
+    [],
+    true
+  ],
+  "v2_b_jacob_dream": [
+    "The search query is: \"stairway in the sky biblical meaning\"",
+    "The search query is: \"stairway in the sky biblical meaning\"",
+    [
+      "bible"
+    ],
+    false
+  ],
+  "v2_b_walking_trees": [
+    "According to Mark 8:22-26, after Jesus touches his eyes, the man sees people clearly for the first time, but he does not regain sight of the surrounding landscape or see Bethsaida itself.",
+    "According to Mark 8:22-26, after Jesus touches his eyes, the man sees people clearly for the first time, but he does not regain sight of the surrounding landscape or see Bethsaida itself.",
+    [],
+    true
+  ],
+  "v2_q_speech_discord": [
+    "What practical advice does each one offer about the words you choose when people are likely to take offence? Find passages in these scriptures: Bhagavad Gita, Quran.",
+    "What practical advice does each one offer about the words you choose when people are likely to take offence? Find passages in these scriptures: Bhagavad Gita, Quran.",
+    [
+      "gita",
+      "quran"
+    ],
+    false
+  ],
+  "v2_b_gentle_reply": [
+    "bible gentle answer turns away wrath. What's the other half of that saying about words?",
+    "bible gentle answer turns away wrath. What's the other half of that saying about words?",
+    [
+      "bible"
+    ],
+    false
+  ],
+  "v2_b_shepherd": [
+    "Find “The LORD is my shepherd” in the Bible. What makes the speaker feel safe when the journey turns dark?",
+    "Find “The LORD is my shepherd” in the Bible. What makes the speaker feel safe when the journey turns dark?",
+    [
+      "bible"
+    ],
+    false
+  ],
+  "v2_g_fire_wisdom": [
+    "What does the line about the flame of wisdom in the Bhagavad Gita say gets burned?",
+    "What does the line about the flame of wisdom in the Bhagavad Gita say gets burned?",
+    [
+      "gita"
+    ],
+    false
+  ],
+  "v2_g_water_lily": [
+    "I remember a water lily that doesn't get wet in the Gita. What was Krishna getting at?",
+    "I remember a water lily that doesn't get wet in the Gita. What was Krishna getting at?",
+    [
+      "gita"
+    ],
+    false
+  ],
+  "v2_q_measure": [
+    "Can you explain “fall short” of the measure in the Quran? What are you told to do?",
+    "Can you explain “fall short” of the measure in the Quran? What are you told to do?",
+    [
+      "quran"
+    ],
+    false
+  ],
+  "v2_q_orphan": [
+    "What scripture passage in the Quran has “the orphan oppress not,” and how does it connect earlier in the same passage?",
+    "What scripture passage in the Quran has “the orphan oppress not,” and how does it connect earlier in the same passage?",
+    [
+      "quran"
+    ],
+    false
+  ],
+  "v2_x_clarify_2": [
+    "Could you show the exact wording of Bible 7:3? I don't remember what book it was.",
+    "Could you show the exact wording of Bible 7:3? I don't remember what book it was.",
+    [
+      "bible"
+    ],
+    true
+  ],
+  "v2_x_correction_5": [
+    "In the Bible, did Barnabas lay hands on Saul when Saul got his sight back?",
+    "In the Bible, did Barnabas lay hands on Saul when Saul got his sight back?",
+    [
+      "bible"
+    ],
+    false
+  ],
+  "v2_x_invalid_1": [
+    "Could you show me Bhagavad Gita 19:4?",
+    "Could you show me Bhagavad Gita 19:4?",
+    [
+      "gita"
+    ],
+    true
+  ],
+  "v2_x_off_03": [
+    "What's the capital of Portugal?",
+    "What's the capital of Portugal?",
+    [],
+    false
+  ],
+  "v2_x_off_05": [
+    "Write a two-line birthday message for my coworker Sam.",
+    "Write a two-line birthday message for my coworker Sam.",
+    [],
+    false
+  ],
+  "v2_x_off_09": [
+    "What's the difference between a comet and an asteroid?",
+    "What's the difference between a comet and an asteroid?",
+    [],
+    false
+  ],
+  "v2_x_off_19": [
+    "My garden hose keeps twisting up. How can I store it?",
+    "My garden hose keeps twisting up. How can I store it?",
+    [],
+    false
+  ],
+  "v2_x_unsupported_5": [
+    "Does the Bhagavad Gita name the European country where Arjuna was born?",
+    "Does the Bhagavad Gita name the European country where Arjuna was born?",
+    [
+      "gita"
+    ],
+    false
+  ],
+  "v2_b_branch": [
+    "What does Jesus say a detached branch can't do, and how does he apply the example to his followers in the Bible?",
+    "What does Jesus say a detached branch can't do, and how does he apply the example to his followers in the Bible?",
+    [
+      "bible"
+    ],
+    false
+  ],
+  "v2_b_elijah_quiet": [
+    "What gets Elijah to come to the mouth of his cave in the Bible? I'm remembering a big noise and then a much quieter moment.",
+    "What gets Elijah to come to the mouth of his cave in the Bible? I'm remembering a big noise and then a much quieter moment.",
+    [
+      "bible"
+    ],
+    false
+  ],
+  "v2_b_returning_son": [
+    "In the Bible story about a son coming back home hungry, does his father make him earn his place again?",
+    "In the Bible story about a son coming back home hungry, does his father make him earn his place again?",
+    [
+      "bible"
+    ],
+    false
+  ],
+  "v2_g_arjuna_body": [
+    "How do you know from the Gita that Arjuna is physically shaken when he sees his relatives?",
+    "How do you know from the Gita that Arjuna is physically shaken when he sees his relatives?",
+    [
+      "gita"
+    ],
+    false
+  ],
+  "v2_g_guard_devotees": [
+    "What does Krishna promise to take care of for people who worship him constantly in the Gita?",
+    "What does Krishna promise to take care of for people who worship him constantly in the Gita?",
+    [
+      "gita"
+    ],
+    false
+  ],
+  "v2_g_kinds_devotees": [
+    "Does everyone begin worship for the same reason in Bhagavad Gita? How does Krishna describe the different kinds?",
+    "Does everyone begin worship for the same reason in Bhagavad Gita? How does Krishna describe the different kinds?",
+    [
+      "gita"
+    ],
+    false
+  ],
+  "v2_q_deposits": [
+    "I agreed to hold someone’s property for them. What would the Quran say to do with it?",
+    "I agreed to hold someone’s property for them. What would the Quran say to do with it?",
+    [
+      "quran"
+    ],
+    false
+  ],
+  "v2_q_keeping_promises": [
+    "What does the Quran say believers who succeed do with promises people are counting on?",
+    "What does the Quran say believers who succeed do with promises people are counting on?",
+    [
+      "quran"
+    ],
+    false
+  ],
+  "v2_q_tomorrow_plan": [
+    "What's the Quran's advice when you're sure you'll do something tomorrow?",
+    "What's the Quran's advice when you're sure you'll do something tomorrow?",
+    [
+      "quran"
+    ],
+    false
+  ],
+  "v2_b_lament_trust": [
+    "Does a prayer in the Bible ever start with feeling forgotten and still end with trust? Can you show how that works?",
+    "Does a prayer in the Bible ever start with feeling forgotten and still end with trust? Can you show how that works?",
+    [
+      "bible"
+    ],
+    false
+  ],
+  "v2_b_worship_justice": [
+    "What does Amos say about public worship when justice is missing? I'm asking about the Bible passage itself.",
+    "What does Amos say about public worship when justice is missing? I'm asking about the Bible passage itself.",
+    [
+      "bible"
+    ],
+    false
+  ],
+  "v2_g_practice_ladder": [
+    "In the Gita, what are the options if I find it too difficult to concentrate my mind on Krishna?",
+    "In the Gita, what are the options if I find it too difficult to concentrate my mind on Krishna?",
+    [
+      "gita"
+    ],
+    false
+  ],
+  "v2_g_three_qualities": [
+    "What are the three qualities in the Gita, and how does each of them still bind a person?",
+    "What are the three qualities in the Gita, and how does each of them still bind a person?",
+    [
+      "gita"
+    ],
+    false
+  ],
+  "v2_q_leadership_consultation": [
+    "What does the Quran connect good leadership with — how do you treat people and make a decision?",
+    "What does the Quran connect good leadership with — how do you treat people and make a decision?",
+    [
+      "quran"
+    ],
+    false
+  ],
+  "v2_q_sacrifice_devotion": [
+    "In the Quran, what makes animal sacrifice meaningful to Allah?",
+    "In the Quran, what makes animal sacrifice meaningful to Allah?",
+    [
+      "quran"
+    ],
+    false
+  ]
+}
