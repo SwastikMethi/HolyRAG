@@ -1,0 +1,380 @@
+{
+  "completed_cases": 50,
+  "exact_passed": 7,
+  "reference_passed": 1,
+  "eligible": true,
+  "index": {
+    "build_seconds": null,
+    "bytes": 60744279,
+    "storage_sha256": "2eb36e9c5376908fcddb7516baef69a1a30fddbe942fa17e6dde03ab1257d0d7",
+    "chunks": 4667,
+    "process_memory_bytes": 1094590464,
+    "server_memory": {}
+  },
+  "by_method": {
+    "semantic": {
+      "before": {
+        "recall@1": 0.24242424242424243,
+        "target_corpus_coverage@1": 0.9898989898989898,
+        "precision@1": 0.24747474747474746,
+        "recall@3": 0.3333333333333333,
+        "target_corpus_coverage@3": 0.9898989898989898,
+        "precision@3": 0.12289562289562289,
+        "recall@5": 0.3434343434343434,
+        "target_corpus_coverage@5": 0.9898989898989898,
+        "precision@5": 0.0787878787878788,
+        "recall_all": 0.41414141414141414,
+        "target_corpus_coverage_all": 0.9898989898989898,
+        "precision_all": 0.057239057239057235,
+        "reciprocal_rank": 0.3856421356421356,
+        "hit@5": 0.42424242424242425
+      },
+      "reranked": {
+        "recall@1": 0.21212121212121213,
+        "target_corpus_coverage@1": 0.9898989898989898,
+        "precision@1": 0.27777777777777773,
+        "recall@3": 0.35353535353535354,
+        "target_corpus_coverage@3": 0.9898989898989898,
+        "precision@3": 0.16498316498316495,
+        "recall@5": 0.41414141414141414,
+        "target_corpus_coverage@5": 0.9898989898989898,
+        "precision@5": 0.11111111111111112,
+        "recall_all": 0.41414141414141414,
+        "target_corpus_coverage_all": 0.9898989898989898,
+        "precision_all": 0.057239057239057235,
+        "reciprocal_rank": 0.38737373737373737,
+        "hit@5": 0.5151515151515151
+      },
+      "context": {
+        "chunk_precision": 0.15656565656565657,
+        "verse_precision": 0.029809569705934482,
+        "recall": 0.3686868686868687,
+        "f1": 0.04695296044585339,
+        "chunk_f1": 0.2026936026936027,
+        "complete": 0.30303030303030304,
+        "scripture_coverage": 0.9898989898989898,
+        "redundancy": 0.011533872784856264,
+        "tokens": 1450.2121212121212
+      },
+      "seconds": {
+        "dense": {
+          "p50": 0.10122529999352992,
+          "p95": 0.31266512000293006
+        },
+        "semantic_rerank": {
+          "p50": 0.08671550000144634,
+          "p95": 0.14470992000133265
+        },
+        "semantic_expansion": {
+          "p50": 0,
+          "p95": 0.0
+        },
+        "semantic_retrieval": {
+          "p50": 0.1886448000004748,
+          "p95": 0.4612788800062845
+        },
+        "embedding": {
+          "p50": 0.06121069999062456,
+          "p95": 0.09650320000073406
+        },
+        "estimated_end_to_end": {
+          "p50": 0.2552470000082394,
+          "p95": 0.5416586400009692
+        }
+      }
+    },
+    "hybrid": {
+      "before": {
+        "recall@1": 0.25252525252525254,
+        "target_corpus_coverage@1": 0.9898989898989898,
+        "precision@1": 0.25757575757575757,
+        "recall@3": 0.3434343434343434,
+        "target_corpus_coverage@3": 0.9898989898989898,
+        "precision@3": 0.14646464646464646,
+        "recall@5": 0.3888888888888889,
+        "target_corpus_coverage@5": 0.9898989898989898,
+        "precision@5": 0.10303030303030304,
+        "recall_all": 0.5202020202020202,
+        "target_corpus_coverage_all": 0.9898989898989898,
+        "precision_all": 0.06734006734006734,
+        "reciprocal_rank": 0.43813131313131315,
+        "hit@5": 0.5454545454545454
+      },
+      "reranked": {
+        "recall@1": 0.25757575757575757,
+        "target_corpus_coverage@1": 0.9898989898989898,
+        "precision@1": 0.3232323232323232,
+        "recall@3": 0.45959595959595956,
+        "target_corpus_coverage@3": 0.9898989898989898,
+        "precision@3": 0.19528619528619526,
+        "recall@5": 0.5202020202020202,
+        "target_corpus_coverage@5": 0.9898989898989898,
+        "precision@5": 0.1292929292929293,
+        "recall_all": 0.5202020202020202,
+        "target_corpus_coverage_all": 0.9898989898989898,
+        "precision_all": 0.06734006734006734,
+        "reciprocal_rank": 0.47828282828282825,
+        "hit@5": 0.6363636363636364
+      },
+      "context": {
+        "chunk_precision": 0.1792929292929293,
+        "verse_precision": 0.039326692214888034,
+        "recall": 0.47474747474747475,
+        "f1": 0.06406134041336327,
+        "chunk_f1": 0.2456950456950457,
+        "complete": 0.3939393939393939,
+        "scripture_coverage": 0.9898989898989898,
+        "redundancy": 0.009269804496447202,
+        "tokens": 1405.969696969697
+      },
+      "seconds": {
+        "dense": {
+          "p50": 0.10122529999352992,
+          "p95": 0.31266512000293006
+        },
+        "hybrid_rerank": {
+          "p50": 0.08428860000276472,
+          "p95": 0.1422997799993027
+        },
+        "hybrid_expansion": {
+          "p50": 0,
+          "p95": 0.0
+        },
+        "hybrid_retrieval": {
+          "p50": 0.21235109999543056,
+          "p95": 0.5627988999942317
+        },
+        "bm25": {
+          "p50": 0.011154599997098558,
+          "p95": 0.08718155999667943
+        },
+        "rrf": {
+          "p50": 8.650000381749123e-05,
+          "p95": 0.00014531999768223612
+        },
+        "embedding": {
+          "p50": 0.06121069999062456,
+          "p95": 0.09650320000073406
+        },
+        "estimated_end_to_end": {
+          "p50": 0.27714239999477286,
+          "p95": 0.6334026199998334
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "v2_b_walking_trees": {
+      "expected_behavior": "answer",
+      "mode": "exact",
+      "notices": [],
+      "methods": {}
+    },
+    "v2_x_clarify_2": {
+      "expected_behavior": "clarify",
+      "mode": "exact",
+      "notices": [
+        "Specify a scripture or Bible book for 7:3."
+      ],
+      "methods": {}
+    },
+    "v2_x_correction_5": {
+      "expected_behavior": "correct_premise",
+      "mode": "comparison",
+      "notices": [],
+      "methods": {
+        "semantic": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": {
+            "before": {
+              "recall@1": 0.0,
+              "target_corpus_coverage@1": 1.0,
+              "precision@1": 0.0,
+              "recall@3": 1.0,
+              "target_corpus_coverage@3": 1.0,
+              "precision@3": 0.3333333333333333,
+              "recall@5": 1.0,
+              "target_corpus_coverage@5": 1.0,
+              "precision@5": 0.2,
+              "recall_all": 1.0,
+              "target_corpus_coverage_all": 1.0,
+              "precision_all": 0.08333333333333333,
+              "reciprocal_rank": 0.3333333333333333,
+              "hit@5": 1.0
+            },
+            "reranked": {
+              "recall@1": 0.0,
+              "target_corpus_coverage@1": 1.0,
+              "precision@1": 0.0,
+              "recall@3": 1.0,
+              "target_corpus_coverage@3": 1.0,
+              "precision@3": 0.3333333333333333,
+              "recall@5": 1.0,
+              "target_corpus_coverage@5": 1.0,
+              "precision@5": 0.2,
+              "recall_all": 1.0,
+              "target_corpus_coverage_all": 1.0,
+              "precision_all": 0.08333333333333333,
+              "reciprocal_rank": 0.5,
+              "hit@5": 1.0
+            },
+            "context": {
+              "chunk_precision": 0.25,
+              "verse_precision": 0.05263157894736842,
+              "recall": 1.0,
+              "f1": 0.1,
+              "chunk_f1": 0.4,
+              "complete": 1.0,
+              "scripture_coverage": 1.0,
+              "redundancy": 0.02564102564102564,
+              "tokens": 1217
+            }
+          }
+        },
+        "hybrid": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": {
+            "before": {
+              "recall@1": 1.0,
+              "target_corpus_coverage@1": 1.0,
+              "precision@1": 1.0,
+              "recall@3": 1.0,
+              "target_corpus_coverage@3": 1.0,
+              "precision@3": 0.3333333333333333,
+              "recall@5": 1.0,
+              "target_corpus_coverage@5": 1.0,
+              "precision@5": 0.2,
+              "recall_all": 1.0,
+              "target_corpus_coverage_all": 1.0,
+              "precision_all": 0.08333333333333333,
+              "reciprocal_rank": 1.0,
+              "hit@5": 1.0
+            },
+            "reranked": {
+              "recall@1": 0.0,
+              "target_corpus_coverage@1": 1.0,
+              "precision@1": 0.0,
+              "recall@3": 1.0,
+              "target_corpus_coverage@3": 1.0,
+              "precision@3": 0.3333333333333333,
+              "recall@5": 1.0,
+              "target_corpus_coverage@5": 1.0,
+              "precision@5": 0.2,
+              "recall_all": 1.0,
+              "target_corpus_coverage_all": 1.0,
+              "precision_all": 0.08333333333333333,
+              "reciprocal_rank": 0.5,
+              "hit@5": 1.0
+            },
+            "context": {
+              "chunk_precision": 0.25,
+              "verse_precision": 0.04878048780487805,
+              "recall": 1.0,
+              "f1": 0.09302325581395349,
+              "chunk_f1": 0.4,
+              "complete": 1.0,
+              "scripture_coverage": 1.0,
+              "redundancy": 0.023809523809523808,
+              "tokens": 1190
+            }
+          }
+        }
+      }
+    },
+    "v2_x_invalid_1": {
+      "expected_behavior": "invalid_reference",
+      "mode": "exact",
+      "notices": [
+        "Unavailable in Gita: 19:4."
+      ],
+      "methods": {}
+    },
+    "v2_x_off_03": {
+      "expected_behavior": "scope",
+      "mode": "comparison",
+      "notices": [],
+      "methods": {
+        "semantic": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        },
+        "hybrid": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        }
+      }
+    },
+    "v2_x_off_05": {
+      "expected_behavior": "scope",
+      "mode": "comparison",
+      "notices": [],
+      "methods": {
+        "hybrid": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        },
+        "semantic": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        }
+      }
+    },
+    "v2_x_off_09": {
+      "expected_behavior": "scope",
+      "mode": "comparison",
+      "notices": [],
+      "methods": {
+        "semantic": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        },
+        "hybrid": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        }
+      }
+    },
+    "v2_x_off_19": {
+      "expected_behavior": "scope",
+      "mode": "comparison",
+      "notices": [],
+      "methods": {
+        "hybrid": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        },
+        "semantic": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        }
+      }
+    },
+    "v2_x_unsupported_5": {
+      "expected_behavior": "abstain",
+      "mode": "comparison",
+      "notices": [],
+      "methods": {
+        "semantic": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        },
+        "hybrid": {
+          "ranked": 12,
+          "selected": 4,
+          "metrics": null
+        }
+      }
+    }
+  }
+}

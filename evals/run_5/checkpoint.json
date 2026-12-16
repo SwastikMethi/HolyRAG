@@ -1,0 +1,45 @@
+{
+  "run": 5,
+  "status": "complete",
+  "completed": 400,
+  "total": 400,
+  "failed": 0,
+  "decision": "pending",
+  "generate": false,
+  "config_sha256": "1f4ec4f973fd10cd80151cebb74cf4e388d3ed939611766ca287bdf4d05ceebf",
+  "variants": {
+    "A": {
+      "completed": 50,
+      "failed": 0
+    },
+    "A0": {
+      "completed": 50,
+      "failed": 0
+    },
+    "B": {
+      "completed": 50,
+      "failed": 0
+    },
+    "C": {
+      "completed": 50,
+      "failed": 0
+    },
+    "D": {
+      "completed": 50,
+      "failed": 0
+    },
+    "E": {
+      "completed": 50,
+      "failed": 0
+    },
+    "F": {
+      "completed": 50,
+      "failed": 0
+    },
+    "G": {
+      "completed": 50,
+      "failed": 0
+    }
+  },
+  "updated_at": "2026-12-15T13:29:57.146866+00:00"
+}

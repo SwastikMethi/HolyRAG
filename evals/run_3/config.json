@@ -1,0 +1,6 @@
+{
+  "base_run": 2,
+  "query_strategy": "planned",
+  "encoder": "snowflake",
+  "chat_model": "glm_4_7_flash"
+}

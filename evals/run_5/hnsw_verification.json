@@ -1,0 +1,18 @@
+{
+  "collection": "scripture_run5_children",
+  "indexed_vectors": 10897,
+  "status": "green",
+  "config": {
+    "m": 16,
+    "ef_construct": 100,
+    "full_scan_threshold": 10,
+    "max_indexing_threads": 0,
+    "on_disk": false
+  },
+  "search_path_counts": {
+    "unfiltered_hnsw": 17,
+    "filtered_large_cardinality": 153,
+    "filtered_exact": 194,
+    "unfiltered_exact": 20
+  }
+}

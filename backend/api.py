@@ -9,11 +9,12 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field, field_validator
 
-from .main import HISTORY_MESSAGES, compare_turn, open_resources
-from .evaluate import OUTPUT
-from .services.benchmark_runs import BenchmarkRuns, RunConflict
-from .services.hybrid_search import BM25Index
-from .services import llm
+from evals.evaluate import OUTPUT
+from evals.benchmark_service import BenchmarkRuns, RunConflict
+from .config import ConfigurationError, HISTORY_MESSAGES, models
+from .services.chat_service import compare_turn, open_resources
+from .services.retrieval.bm25_search import BM25Index
+from .services.shared import llm_service as llm
 
 
 logger = logging.getLogger(__name__)
@@ -70,8 +71,6 @@ def get_resources(state):
 def close_resources(state):
     if state.resources is not None:
         state.resources[0].close()
-        if hasattr(state.resources[1], "close"):
-            state.resources[1].close()
         state.resources = None
         state.bm25 = None
 
@@ -108,7 +107,7 @@ def run_turn(payload, state, emit):
         ]
         result = compare_turn(payload.question, history, *resources, bm25=bm25, emit=emit)
         emit({"type": "answer", **result})
-    except llm.ProviderError as error:
+    except (llm.ProviderError, ConfigurationError) as error:
         emit({"type": "error", "message": str(error)})
     except (ConnectionError, TimeoutError):
         emit({"type": "error", "message": "Start Ollama on this computer, then try again."})
@@ -180,10 +179,11 @@ async def list_evals():
         encoder = getattr(resources[1], "name", "snowflake")
     else:
         try:
-            settings = llm.chat_settings(llm.selected("CHAT_MODEL", llm.LOCAL))
+            encoder, name = models()
+            settings = llm.chat_settings(name)
         except ValueError:
             settings = {"provider": "invalid", "chat_model": "Check backend/.env"}
-        encoder = llm.selected("EMBEDDING_MODEL", "snowflake")
+            encoder = "invalid"
     return {**catalog, "active_model": {**settings, "encoder": str(encoder)}}
 
 

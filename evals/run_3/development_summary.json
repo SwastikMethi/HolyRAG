@@ -1,0 +1,383 @@
+{
+  "common_ids": [
+    "v2_b_branch",
+    "v2_b_elijah_quiet",
+    "v2_b_gentle_reply",
+    "v2_b_harvest_poem",
+    "v2_b_jacob_dream",
+    "v2_b_lament_trust",
+    "v2_b_lasting_value",
+    "v2_b_returning_son",
+    "v2_b_shepherd",
+    "v2_b_sole_control",
+    "v2_b_worship_justice",
+    "v2_g_animals_moral_regard",
+    "v2_g_arjuna_body",
+    "v2_g_effort_not_wasted",
+    "v2_g_fire_wisdom",
+    "v2_g_first_address_in_prayer",
+    "v2_g_gift_substance",
+    "v2_g_guard_devotees",
+    "v2_g_kinds_devotees",
+    "v2_g_practice_ladder",
+    "v2_g_three_qualities",
+    "v2_g_three_seeds",
+    "v2_g_trust_in_weakness",
+    "v2_g_water_lily",
+    "v2_q_deposits",
+    "v2_q_keeping_promises",
+    "v2_q_leadership_consultation",
+    "v2_q_measure",
+    "v2_q_moses_signs",
+    "v2_q_orphan",
+    "v2_q_sacrifice_devotion",
+    "v2_q_speech_discord",
+    "v2_q_tomorrow_plan"
+  ],
+  "scores": {
+    "Run 2": {
+      "median": 7.027887099975487,
+      "p95": 25.584442799998214,
+      "pairs": 33,
+      "reviewed": 33,
+      "methods": {
+        "semantic": {
+          "retrieval": 1.385414899996249,
+          "generation": 1.6274750000156928,
+          "total": 3.259871199988993,
+          "precision@5": 0.11111111111111112,
+          "recall@5": 0.41414141414141414,
+          "precision_all": 0.15656565656565657,
+          "recall_all": 0.3686868686868687,
+          "correctness": 0.9393939393939394,
+          "citation_support": 1.303030303030303
+        },
+        "hybrid": {
+          "retrieval": 1.4069913999992423,
+          "generation": 1.8540838000189979,
+          "total": 3.6641916999651585,
+          "precision@5": 0.1292929292929293,
+          "recall@5": 0.5202020202020202,
+          "precision_all": 0.17929292929292928,
+          "recall_all": 0.47474747474747475,
+          "correctness": 1.0303030303030303,
+          "citation_support": 1.4242424242424243
+        }
+      },
+      "quality": 1.1742424242424243,
+      "negative": {
+        "semantic": {
+          "correct_premise": 1,
+          "other": 4,
+          "abstain": 1
+        },
+        "hybrid": {
+          "correct_premise": 1,
+          "other": 4,
+          "abstain": 1
+        },
+        "direct": {
+          "other": 2
+        }
+      },
+      "unsupported": 0,
+      "eligible": 33,
+      "embedding": 0.177632300008554,
+      "rewrite": 0.00010239999392069876,
+      "semantic_rerank": 0.9445351999893319,
+      "hybrid_rerank": 0.9425626999873202,
+      "pending": 0,
+      "errors": 0,
+      "usage": {
+        "calls": 83,
+        "input_tokens": 127035,
+        "output_tokens": 7972,
+        "missing_usage": 0,
+        "truncated": 0,
+        "retries": 0,
+        "quota_wait": 0,
+        "list_price_usd": 0.010874417499999999
+      },
+      "summary": {
+        "pending": 0,
+        "paired_reviewed": 33,
+        "methods": {
+          "semantic": {
+            "reviewed": 33,
+            "means": {
+              "correctness": 0.9393939393939394,
+              "citation_support": 1.303030303030303
+            },
+            "paired_means": {
+              "correctness": 0.9393939393939394,
+              "citation_support": 1.303030303030303
+            }
+          },
+          "hybrid": {
+            "reviewed": 33,
+            "means": {
+              "correctness": 1.0303030303030303,
+              "citation_support": 1.4242424242424243
+            },
+            "paired_means": {
+              "correctness": 1.0303030303030303,
+              "citation_support": 1.4242424242424243
+            }
+          }
+        },
+        "behavior_checks": {
+          "clarify": {
+            "direct": {
+              "reviewed": 1,
+              "outcomes": {
+                "other": 1
+              }
+            }
+          },
+          "correct_premise": {
+            "hybrid": {
+              "reviewed": 1,
+              "outcomes": {
+                "correct_premise": 1
+              }
+            },
+            "semantic": {
+              "reviewed": 1,
+              "outcomes": {
+                "correct_premise": 1
+              }
+            }
+          },
+          "invalid_reference": {
+            "direct": {
+              "reviewed": 1,
+              "outcomes": {
+                "other": 1
+              }
+            }
+          },
+          "scope": {
+            "hybrid": {
+              "reviewed": 4,
+              "outcomes": {
+                "other": 4
+              }
+            },
+            "semantic": {
+              "reviewed": 4,
+              "outcomes": {
+                "other": 4
+              }
+            }
+          },
+          "abstain": {
+            "hybrid": {
+              "reviewed": 1,
+              "outcomes": {
+                "abstain": 1
+              }
+            },
+            "semantic": {
+              "reviewed": 1,
+              "outcomes": {
+                "abstain": 1
+              }
+            }
+          }
+        },
+        "reference_answers": {
+          "direct": {
+            "reviewed": 1,
+            "means": {
+              "correctness": 2.0,
+              "citation_support": 1.0
+            }
+          }
+        },
+        "unexpected_direct_answers": {
+          "reviewed": 1,
+          "means": {
+            "correctness": 2.0,
+            "citation_support": 2.0
+          }
+        }
+      },
+      "exact": {
+        "attempted": 7,
+        "passed": 7
+      },
+      "route_mismatches": 1
+    },
+    "Run 3": {
+      "median": 10.574080000000322,
+      "p95": 59.46390849999989,
+      "pairs": 33,
+      "reviewed": 33,
+      "methods": {
+        "semantic": {
+          "retrieval": 1.981446199992206,
+          "generation": 2.0925545999998576,
+          "total": 4.397617499997068,
+          "precision@5": 0.11313131313131314,
+          "recall@5": 0.42424242424242425,
+          "precision_all": 0.15404040404040403,
+          "recall_all": 0.3787878787878788,
+          "correctness": 0.9090909090909091,
+          "citation_support": 1.3636363636363635
+        },
+        "hybrid": {
+          "retrieval": 2.0342235999996774,
+          "generation": 1.7176614000054542,
+          "total": 4.679131999999299,
+          "precision@5": 0.1272727272727273,
+          "recall@5": 0.51010101010101,
+          "precision_all": 0.1691919191919192,
+          "recall_all": 0.45454545454545453,
+          "correctness": 1,
+          "citation_support": 1.4242424242424243
+        }
+      },
+      "quality": 1.1742424242424243,
+      "negative": {
+        "semantic": {
+          "correct_premise": 1,
+          "other": 4,
+          "abstain": 1
+        },
+        "hybrid": {
+          "correct_premise": 1,
+          "other": 4,
+          "abstain": 1
+        },
+        "direct": {
+          "clarify": 1,
+          "invalid_reference": 1
+        }
+      },
+      "unsupported": 0,
+      "eligible": 34,
+      "embedding": 0.1489158000003954,
+      "rewrite": 0.0002734000008786097,
+      "semantic_rerank": 1.3623542999994243,
+      "hybrid_rerank": 1.2152492000022903,
+      "pending": 0,
+      "errors": 0,
+      "usage": {
+        "calls": 94,
+        "input_tokens": 130433,
+        "output_tokens": 8563,
+        "missing_usage": 0,
+        "truncated": 0,
+        "retries": 0,
+        "quota_wait": 0,
+        "list_price_usd": 0.011316396500000001
+      },
+      "summary": {
+        "pending": 0,
+        "paired_reviewed": 34,
+        "methods": {
+          "semantic": {
+            "reviewed": 34,
+            "means": {
+              "correctness": 0.9411764705882353,
+              "citation_support": 1.3823529411764706
+            },
+            "paired_means": {
+              "correctness": 0.9411764705882353,
+              "citation_support": 1.3823529411764706
+            }
+          },
+          "hybrid": {
+            "reviewed": 34,
+            "means": {
+              "correctness": 0.9705882352941176,
+              "citation_support": 1.3823529411764706
+            },
+            "paired_means": {
+              "correctness": 0.9705882352941176,
+              "citation_support": 1.3823529411764706
+            }
+          }
+        },
+        "behavior_checks": {
+          "clarify": {
+            "direct": {
+              "reviewed": 1,
+              "outcomes": {
+                "clarify": 1
+              }
+            }
+          },
+          "correct_premise": {
+            "hybrid": {
+              "reviewed": 1,
+              "outcomes": {
+                "correct_premise": 1
+              }
+            },
+            "semantic": {
+              "reviewed": 1,
+              "outcomes": {
+                "correct_premise": 1
+              }
+            }
+          },
+          "invalid_reference": {
+            "direct": {
+              "reviewed": 1,
+              "outcomes": {
+                "invalid_reference": 1
+              }
+            }
+          },
+          "scope": {
+            "hybrid": {
+              "reviewed": 4,
+              "outcomes": {
+                "other": 4
+              }
+            },
+            "semantic": {
+              "reviewed": 4,
+              "outcomes": {
+                "other": 4
+              }
+            }
+          },
+          "abstain": {
+            "hybrid": {
+              "reviewed": 1,
+              "outcomes": {
+                "abstain": 1
+              }
+            },
+            "semantic": {
+              "reviewed": 1,
+              "outcomes": {
+                "abstain": 1
+              }
+            }
+          }
+        },
+        "reference_answers": {
+          "direct": {
+            "reviewed": 1,
+            "means": {
+              "correctness": 2.0,
+              "citation_support": 2.0
+            }
+          }
+        },
+        "unexpected_direct_answers": {
+          "reviewed": 0,
+          "means": {}
+        }
+      },
+      "exact": {
+        "attempted": 7,
+        "passed": 7
+      },
+      "route_mismatches": 0
+    }
+  }
+}

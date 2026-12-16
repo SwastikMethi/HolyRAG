@@ -1,0 +1,107 @@
+{
+  "suite_sha256": "f67d2eb70569b5f3e5fe39837f5c97e776dba35b5c850034151e4eed166ab12d",
+  "frozen_trace_sha256": "da97fb017877ab66f29f1c30c84f96c234a0f1fc880f3d75c9260805e8e66b84",
+  "baseline_sha256": "2eb36e9c5376908fcddb7516baef69a1a30fddbe942fa17e6dde03ab1257d0d7",
+  "index_sha256": "a412d80e330bf339304ffdc96a261dbc8cbe9256fb016ae99d20944b14445375",
+  "sources": {
+    "gita-verses.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+    "gita-translations.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+    "quran.json": "f93ecb2a50578c9cc4e5b89630e79fa9bcdd1d289b1a858f2aedf5aa55e8194a",
+    "bible.json": "6eb5ddf646f1b8fd17013b7ab098f87d53bfae032fecc9ad34258a554a2e4c86"
+  },
+  "embedding": "snowflake-arctic-embed:latest",
+  "embedding_digest": "21ab8b9b0545e26a78164a910691440a3f1de1bfa41c3953d7451d52036c581a",
+  "reranker": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "reranker_device": "cuda",
+  "repeats": 3,
+  "generate": false,
+  "variants": {
+    "A": [
+      "overlap",
+      "embedded",
+      false
+    ],
+    "A0": [
+      "full_no_overlap",
+      "embedded",
+      false
+    ],
+    "B": [
+      "children",
+      "embedded",
+      false
+    ],
+    "C": [
+      "children",
+      "embedded",
+      true
+    ],
+    "D": [
+      "children",
+      "server_exact",
+      true
+    ],
+    "E": [
+      "children",
+      "server_hnsw",
+      true
+    ],
+    "F": [
+      "children",
+      "neo4j",
+      false
+    ],
+    "G": [
+      "children",
+      "neo4j",
+      true
+    ]
+  },
+  "child_sizes": {
+    "gita": [
+      128,
+      0
+    ],
+    "quran": [
+      160,
+      0
+    ],
+    "bible": [
+      128,
+      0
+    ]
+  },
+  "original_sizes": {
+    "gita": [
+      384,
+      88
+    ],
+    "quran": [
+      448,
+      80
+    ],
+    "bible": [
+      320,
+      56
+    ]
+  },
+  "candidates": [
+    12,
+    6
+  ],
+  "selected": [
+    4,
+    2
+  ],
+  "bm25": [
+    1.2,
+    0.75
+  ],
+  "rrf_k": 60,
+  "hnsw": {
+    "m": 16,
+    "ef_construct": 100,
+    "hnsw_ef": 128,
+    "quantization": false
+  }
+}

@@ -1,38 +1,36 @@
 # Repository Guidelines
 
-## Project Structure
+## Project structure
 
-HolyRAG compares Semantic and Hybrid retrieval across the Bhagavad Gita, Quran, and Bible. Keep exact verse and range lookups on the metadata path.
+HolyRAG compares Semantic and Hybrid retrieval across the Bhagavad Gita, Quran and Bible. Keep exact references on the metadata lookup path.
 
-- `backend/api.py` exposes FastAPI routes. `backend/main.py` handles chat, retrieval, and citations. `backend/services/` contains ingestion, embeddings, hybrid search, model clients, and benchmark jobs.
-- `frontend/src/` contains React components, CSS, and the API client. Start with `main.jsx` for chat or `benchmark.jsx` for evaluations.
-- `backend/evals/` stores question fixtures and validation code. Preserve published reports under `evals/run_*/`. Keep downloaded texts, model weights, Qdrant indexes, and local results under the ignored `data/` directory.
+- `backend/api.py` exposes FastAPI routes. `backend/main.py` runs terminal chat. `backend/config.py` defines active defaults.
+- `backend/services/chat_service.py` connects ingestion-independent retrieval and generation. Put corpus processing in `ingestion/`, search in `retrieval/`, prompts and citations in `generation/`, and database and model clients in `shared/`. Keep retrieval independent of evals.
+- `frontend/src/` contains React views and the API client.
+- `evals/` contains fixtures, evaluation tools and numbered reports. Preserve historical artifacts. Keep datasets, indexes, model weights, backups and local results under ignored `data/`.
 
-## Development Commands
+## Development commands
 
-Follow the [setup guide](README.md#run-locally) for Python 3.12, Node.js, Ollama, and MiniLM. Run commands from the repository root with `.venv` active.
+Follow the [setup guide](README.md#run-locally) for Python 3.12, Node.js, Ollama and MiniLM. Run commands from the root with the virtual environment active.
 
 | Command | Purpose |
 |---|---|
-| `python -m pip install -r backend/requirements.txt` | Install backend dependencies. |
-| `python -m backend.services.ingestion` | Download the editions and build the local index. |
-| `python -m uvicorn backend.api:app --port 8000` | Start FastAPI. |
+| `python -m pip install -r backend/requirements.txt` | Install dependencies. |
+| `python -m backend.services.ingestion.data_ingestion_service` | Build the local index. |
+| `python -m uvicorn backend.api:app --port 8000` | Start the API. |
 | `npm --prefix frontend ci` | Install locked frontend dependencies. |
-| `npm --prefix frontend run dev` | Start Vite in another terminal on port 5173. |
-| `npm --prefix frontend run build` | Build the production frontend. |
+| `npm --prefix frontend run dev` | Start Vite. |
 
-Stop the API before ingestion or CLI evaluations. Only one process can open the same embedded Qdrant directory.
+Stop the API before ingestion or CLI evaluations. Embedded Qdrant needs a single owner.
 
-## Coding Style
+## Style and tests
 
-Use four spaces and `snake_case` functions in Python. Add a 4–7 word purpose comment above each service function. In JSX, use two spaces, single quotes, and omit semicolons. Name components in `PascalCase` and handlers in `camelCase`. Match nearby code since the repository has no configured linter or formatter.
+Use four spaces, snake_case and a 4-7 word purpose comment above each Python service function. In JSX use two spaces, single quotes, PascalCase components and camelCase handlers. Match nearby formatting.
 
-## Testing and Evaluation
+Mirror the service packages in `tests/`. Use unittest, `test_*.py` files, isolated indexes and mocked providers. Run `python -m unittest discover -s tests`. For UI changes run `npm --prefix frontend run build` and check chat and Benchmark in the browser.
 
-Run `python -m unittest discover -s backend`. Add `test_*` methods in `backend/test_*.py` for changed behavior. Mock provider calls and use isolated indexes. The suite has no coverage threshold. For UI changes, build the frontend and check chat and Benchmark in the browser.
+Validate fixture changes with `python -m evals.validate`. Read the [roadmap](evals/OPTIMIZATION_PLAN.md), master checkpoint and current progress before experiments. Resume compatible checkpoints. Compare paired development cases, then pause for a decision before promotion or holdout.
 
-After editing the 250-case fixture, run `python -m backend.evals.validate`. Compare retrieval changes on matching development cases before running the holdout. See the [benchmark guide](backend/evals/README.md).
+## Commits and pull requests
 
-## Commits and Pull Requests
-
-Use short, descriptive subjects like `Document local setup and evaluation workflows`. Describe the change, link relevant issues, and list checks run. Include screenshots for UI changes or paired metrics for retrieval changes. Keep provider credentials in `backend/.env` and check staged files for secrets.
+Use short subjects like `Document local setup and evaluation workflows`. Describe the change, link issues and list checks. Include screenshots or paired retrieval metrics when applicable. Keep secrets in `backend/.env` and check staged files for credentials.

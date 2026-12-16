@@ -1,3 +1,3 @@
 # The benchmark verifies the SHA-256 of these files.
-backend/evals/scripture_v*.jsonl -text whitespace=cr-at-eol
+evals/fixtures/scripture_v*.jsonl -text whitespace=cr-at-eol
 evals/run_*/development_summary.json text eol=lf
